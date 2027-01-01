@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnp.*
+.yarn/*
+
+# Build output and generated files
+dist/
+out/
+desktop/target/
+desktop/src-tauri/gen/
+*.tsbuildinfo
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.swp
+*.swo
+*~
+
+# Python caches (tools/pack.py)
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local agent/tool state (skills folders stay tracked)
+.remember/
+.claude/settings.local.json
+.claude/worktrees/
+.claude/todos/

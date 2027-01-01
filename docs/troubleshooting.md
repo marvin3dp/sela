@@ -1,0 +1,30 @@
+# Troubleshooting
+
+| Symptom                                        | Cause and fix                                                                                                                                                                                                              |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Panel shows “Penghubung belum tersambung”      | Sela Desktop is not running, or the connector is stopped. Start it and wait for **Penghubung aktif**; only one Sela window/connector can use port 43127. Reload the TikTok LIVE tab after the app starts.                  |
+| App fails to start: port in use                | Another process holds port 43127 (for example a leftover Sela session). Close that process and press **Jalankan penghubung** again.                                                                                        |
+| “Kunci ditolak” (AUTH)                         | The key is wrong or revoked, or the project cannot use the model. Replace the key on the **Keys** page or in the environment and restart the session.                                                                      |
+| “Kuota sementara penuh” (QUOTA)                | Add another key. Sela rotates keys per model with exponential cooldowns and honors `Retry-After`.                                                                                                                          |
+| Host captions appear late                      | The Live model needs a stable connection; a caption segment appears after a pause or the end of a sentence. Check the app log with `RUST_LOG=sela_connector=debug` (never contains keys).                                  |
+| Trace and audio meter do not move when idle    | Expected: they only react to real session events. With reduced motion enabled, the meter updates without animation.                                                                                                        |
+| Extension not detected in onboarding           | Make sure the extension is loaded unpacked in Chrome/Chromium/Edge/Brave/Vivaldi in the same user profile, then reload the extensions page and press **Check again** in the card.                                          |
+| The Sela icon does nothing on a LIVE page      | The panel only captures a normal TikTok LIVE (`www.tiktok.com/.../live`), Twitch channel (`www.twitch.tv/<channel>`), or YouTube LIVE (`www.youtube.com/watch?v=<id>`) tab. Reload the tab after installing the extension. |
+| No translate button in the YouTube comment box | YouTube's chat runs in an iframe; signed-out viewers see **Sign in to chat**. Sign in to Google to translate and send comments.                                                                                            |
+| Twitch chat comments are not read              | Open the Twitch chat panel (the chat icon in the channel page) so the message list and composer are visible.                                                                                                               |
+| Twitch comment cards show only initials        | Twitch's native chat has no per-user avatars; Sela uses the first letter of the display name. TikTok and YouTube comments show avatars.                                                                                    |
+| YouTube comments stop after the chat reloads   | Sela re-injects its chat script when the `/live_chat` iframe mounts late or reloads; if it still stalls, reload the LIVE tab and start again.                                                                              |
+| No audio is captured                           | The LIVE tab must be audible (not muted by the tab). Press **Mulai terjemahan** while on the LIVE tab.                                                                                                                     |
+| macOS: “Sela is damaged” or will not open      | The build is ad-hoc signed. Right-click → **Open**, or `xattr -dr com.apple.quarantine /Applications/Sela.app`.                                                                                                            |
+| Windows SmartScreen warning                    | The build is unsigned. Choose **More info → Run anyway**, or sign it with an Authenticode certificate.                                                                                                                     |
+| Blank window on Linux                          | Install `libwebkit2gtk-4.1-0` and the other runtime libraries listed in [development.md](development.md#prerequisites), then relaunch.                                                                                     |
+| Stop everything                                | Tray menu → **Keluar**. Closing with the X only hides the window to the tray when that option is enabled.                                                                                                                  |
+
+## Where to look
+
+- **Logs**: launch from a terminal with `RUST_LOG=sela_desktop=debug,sela_connector=debug` to see connector activity. Logs never contain full API keys.
+- **Config folder**: see the table in [installation.md](installation.md#first-launch) — `settings.json`, `history.db`, and the `0600` key fallback `provider-keys.json`.
+- **History database**: `history.db` in the config folder. Use **Data → Hapus data** in the app to clear it; exported files go to your Downloads folder.
+- **Real integration test**: `GEMINI_API_KEYS=... cargo test -p sela-connector --test gemini_live -- --ignored --nocapture` exercises a real Live session (opt-in, needs a valid key).
+
+If the problem persists, open an issue with the steps you ran, the on-screen error code, and the relevant log lines with any personal data removed.

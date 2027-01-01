@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sela · Penerjemah LIVE</title>
+    <link rel="icon" href="assets/sela.svg" />
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="ic-auto" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="12.5" rx="2.5" />
+        <path d="M9 20h6m-3-3v3" />
+      </symbol>
+      <symbol id="ic-light" viewBox="0 0 24 24">
+        <circle class="icCore" cx="12" cy="12" r="4" />
+        <path
+          class="icPivot"
+          d="M12 2v2m0 16v2m10-10h-2M4 12H2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+        />
+      </symbol>
+      <symbol id="ic-dark" viewBox="0 0 24 24">
+        <path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z" />
+      </symbol>
+      <symbol id="ic-cc" viewBox="0 0 24 24">
+        <rect class="icCore" x="2" y="4.5" width="20" height="15" rx="3.5" />
+        <path
+          class="icBob"
+          d="M10 10c-3-2.5-5 1.6-3 3.8 1 1 2.1.8 3 .2m7-4c-3-2.5-5 1.6-3 3.8 1 1 2.1.8 3 .2"
+        />
+      </symbol>
+      <symbol id="ic-replay" viewBox="0 0 24 24">
+        <path d="M3.5 5v5h5M3.5 10a8.5 8.5 0 1 1 1.8 7.5" />
+      </symbol>
+      <symbol id="ic-help" viewBox="0 0 24 24">
+        <circle class="icCore" cx="12" cy="12" r="9" />
+        <g class="icMark">
+          <path d="M9.4 9.2a2.7 2.7 0 1 1 4.1 2.3c-1 .55-1.6.95-1.6 2.3" />
+          <path d="M12 17h.01" />
+        </g>
+      </symbol>
+      <symbol id="ic-cog" viewBox="0 0 24 24">
+        <path
+          class="icPivot"
+          d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2Z"
+        />
+        <circle class="icCore" cx="12" cy="12" r="3" />
+      </symbol>
+      <symbol id="ic-sound" viewBox="0 0 24 24">
+        <path class="icBarOut" d="M3 10v4M21 10v4" />
+        <path class="icBarMid" d="M7.5 5v14M16.5 7v10" />
+        <path class="icBarCenter" d="M12 2v20" />
+      </symbol>
+      <symbol id="ic-chat" viewBox="0 0 24 24">
+        <path
+          d="M21 11.5c0 4.9-4.1 8.5-9 8.5a9.7 9.7 0 0 1-4-.8L3 21l1.6-4.6A7.8 7.8 0 0 1 3 11.5C3 6.7 7.1 3 12 3s9 3.7 9 8.5Z"
+        />
+        <path class="icDot1" d="M8 11.7h.01" stroke-width="2.6" />
+        <path class="icDot2" d="M12 11.7h.01" stroke-width="2.6" />
+        <path class="icDot3" d="M16 11.7h.01" stroke-width="2.6" />
+      </symbol>
+      <symbol id="ic-history" viewBox="0 0 24 24">
+        <path class="icPivot" d="M3 5v5h5M3.3 10a9 9 0 1 1 1.3 7" />
+        <path class="icHand" d="M12 7v5l3.6 2.1" />
+      </symbol>
+      <symbol id="ic-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16" />
+        <path class="icNudge" d="m14 6 6 6-6 6" />
+      </symbol>
+      <symbol id="ic-close" viewBox="0 0 24 24">
+        <path class="icBladeA" d="m6 6 12 12" />
+        <path class="icBladeB" d="M18 6 6 18" />
+      </symbol>
+      <symbol id="ic-down" viewBox="0 0 24 24"><path class="icBob" d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="ic-globe" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+        <path d="M2 12h20" />
+      </symbol>
+      <symbol id="ic-shield" viewBox="0 0 24 24">
+        <path d="M4 5.5 12 2l8 3.5V12c0 4.6-3.3 7.5-8 10-4.7-2.5-8-5.4-8-10z" />
+        <path d="m9 12 2 2 4-4" />
+      </symbol>
+      <symbol id="ic-play" viewBox="0 0 24 24">
+        <path
+          d="M6 5.7a1.4 1.4 0 0 1 2.1-1.2l11 6.3a1.38 1.38 0 0 1 0 2.4l-11 6.3A1.4 1.4 0 0 1 6 18.3Z"
+          stroke="none"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="ic-stop" viewBox="0 0 24 24">
+        <rect x="5" y="5" width="14" height="14" rx="3" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="ic-pause" viewBox="0 0 24 24">
+        <path d="M8 5v14m8-14v14" stroke-width="4" />
+      </symbol>
+      <symbol id="ic-translate" viewBox="0 0 24 24">
+        <path
+          d="M3 6h12M9 3v3m3.5 0c-.75 5.5-4 9-9 11m2.7-7c1.4 3 3 4.3 5.1 5.1M13 21l4.5-11L22 21m-7.6-3.5h6.1"
+        />
+      </symbol>
+    </svg>
+    <main id="panel" class="quietRail" aria-label="Panel Sela">
+      <header class="top">
+        <div class="brand panelBrand"><img src="assets/sela.svg" alt="" />Sela</div>
+        <div class="previewTitle">
+          <svg class="ic"><use href="#ic-translate" /></svg>Terjemahan
+        </div>
+        <span id="mode" class="pill" hidden>Demo</span>
+        <span class="fill"></span>
+        <button
+          id="helpButton"
+          aria-haspopup="dialog"
+          class="iconButton"
+          aria-label="Cara memasang dan memakai Sela"
+          title="Bantuan"
+        >
+          <svg class="ic"><use href="#ic-help" /></svg>
+        </button>
+        <button
+          id="settingsButton"
+          aria-haspopup="dialog"
+          class="iconButton"
+          aria-label="Pengaturan"
+          title="Pengaturan subtitle dan panel"
+        >
+          <svg class="ic"><use href="#ic-cog" /></svg>
+        </button>
+      </header>
+      <div id="notice" role="status" hidden></div>
+      <section id="idle" class="quietRail" tabindex="0" aria-label="Bahasa dan sumber terjemahan">
+        <div id="setupBody">
+          <div class="intro">
+            <h1>Terjemahkan LIVE</h1>
+            <p id="tabHint">Buka siaran TikTok LIVE, Twitch, atau YouTube LIVE di tab ini.</p>
+          </div>
+          <div class="formLabels">
+            <label for="host">Bahasa host</label><label for="target">Bahasa tujuan</label>
+          </div>
+          <div class="route">
+            <label class="choice"
+              ><span class="flag" id="hostFlag"></span
+              ><select id="host" aria-label="Bahasa host"></select
+              ><svg class="ic tiny"><use href="#ic-down" /></svg
+            ></label>
+            <svg class="ic arrow"><use href="#ic-arrow" /></svg>
+            <label class="choice"
+              ><span class="flag" id="targetFlag"></span
+              ><select id="target" aria-label="Bahasa tujuan"></select
+              ><svg class="ic tiny"><use href="#ic-down" /></svg
+            ></label>
+          </div>
+          <h2 class="sectionLabel">Sumber terjemahan</h2>
+          <div class="group">
+            <label class="source"
+              ><span class="sourceIcon"
+                ><svg class="ic"><use href="#ic-sound" /></svg></span
+              ><span class="grow"><b>Suara host</b><small>Audio tab, bukan mikrofon</small></span
+              ><input id="audio" class="switch" type="checkbox" checked
+            /></label>
+            <label class="source"
+              ><span class="sourceIcon"
+                ><svg class="ic"><use href="#ic-chat" /></svg></span
+              ><span class="grow"><b>Komentar</b><small>Deteksi bahasa tiap pesan</small></span
+              ><input id="chat" class="switch" type="checkbox" checked
+            /></label>
+          </div>
+          <div class="bridgeLine">
+            <span class="dot" id="bridgeDot"></span
+            ><span id="bridgeText" role="status">Penghubung Sela</span
+            ><button class="linkButton" id="checkButton">Cek koneksi</button>
+          </div>
+          <button id="how" aria-haspopup="dialog" class="how">
+            Cara menyiapkan penghubung <svg class="ic tiny"><use href="#ic-arrow" /></svg>
+          </button>
+          <div class="space"></div>
+          <p class="privacy">
+            <svg class="ic"><use href="#ic-shield" /></svg
+            ><span id="disclosure"
+              >Saat dimulai, audio tab dan teks komentar diproses Google Gemini. Biaya API dapat
+              berlaku.</span
+            >
+          </p>
+        </div>
+      </section>
+      <section id="live" hidden>
+        <div class="route currentRoute">
+          <div class="choice">
+            <span class="flag" id="liveHostFlag"></span><span id="liveHost"></span
+            ><select
+              id="liveCommentLang"
+              aria-label="Bahasa komentar ke host"
+              title="Atur bahasa komentar ke host"
+              hidden
+            ></select
+            ><svg id="liveHostCaret" class="ic tiny" hidden><use href="#ic-down" /></svg>
+          </div>
+          <svg class="ic arrow"><use href="#ic-arrow" /></svg>
+          <div class="choice">
+            <span class="flag" id="liveTargetFlag"></span><span id="liveTarget"></span
+            ><select id="demoTarget" aria-label="Bahasa tujuan demo" hidden>
+              <option value="id">Indonesia</option>
+              <option value="en">Inggris</option></select
+            ><svg id="demoCaret" class="ic tiny" hidden><use href="#ic-down" /></svg>
+          </div>
+        </div>
+        <div id="hostCard">
+          <div class="bar">
+            <h2>
+              <svg class="ic"><use href="#ic-sound" /></svg>Suara host
+            </h2>
+            <span class="fill"></span>
+            <div class="pulse" id="meter" aria-hidden="true"></div>
+            <button
+              id="liveCC"
+              class="iconButton"
+              title="Subtitle di video"
+              aria-label="Subtitle di video"
+              aria-pressed="true"
+              hidden
+            >
+              <svg class="ic"><use href="#ic-cc" /></svg>
+            </button>
+            <button
+              id="historyButton"
+              aria-haspopup="dialog"
+              title="Riwayat ucapan sesi ini"
+              aria-label="Riwayat ucapan"
+              class="iconButton"
+            >
+              <svg class="ic"><use href="#ic-history" /></svg>
+            </button>
+          </div>
+          <div
+            id="voiceScroll"
+            class="quietRail"
+            tabindex="0"
+            role="region"
+            aria-label="Ucapan host"
+          >
+            <div id="hostBody" role="status" dir="auto">
+              <p id="hostText"></p>
+              <p id="hostOriginal" class="original" dir="auto"></p>
+              <p id="hostStatus" class="quiet">Menunggu suara…</p>
+            </div>
+            <p id="partial" dir="auto" hidden></p>
+          </div>
+        </div>
+        <section id="comments" aria-label="Terjemahan komentar">
+          <div class="bar chatHead">
+            <h2>
+              <svg class="ic"><use href="#ic-chat" /></svg>Komentar
+            </h2>
+            <span id="total">0</span><span class="fill"></span>
+            <button
+              id="scrollToggle"
+              class="followPill"
+              aria-label="Jeda gulir otomatis"
+              title="Jeda gulir otomatis"
+            >
+              <span>Otomatis</span><span id="jump" hidden aria-live="polite"></span
+              ><svg class="ic"><use href="#ic-pause" /></svg>
+            </button>
+          </div>
+          <div class="stream">
+            <div
+              id="feed"
+              class="quietRail"
+              role="region"
+              tabindex="0"
+              aria-label="Daftar komentar"
+            >
+              <p id="empty">Menunggu komentar baru…</p>
+              <div id="messages"></div>
+            </div>
+          </div>
+        </section>
+        <p id="onlyAudio" class="quiet" hidden>
+          Komentar dinonaktifkan. Anda bisa membuka riwayat ucapan dari ikon jam.
+        </p>
+      </section>
+      <footer class="controls">
+        <button
+          id="originalButton"
+          type="button"
+          role="switch"
+          aria-checked="true"
+          title="Tampilkan teks asli beserta terjemahan"
+          hidden
+        >
+          <span class="knob"></span>Teks asli
+        </button>
+        <button id="mainAction" class="primary">
+          <svg class="ic"><use href="#ic-play" /></svg><span>Mulai terjemahan</span>
+        </button>
+        <button id="tryDemo" class="subtle">Coba demo tanpa API</button>
+      </footer>
+    </main>
+    <dialog id="settings" aria-labelledby="settingsTitle">
+      <header class="sheetHead">
+        <h2 id="settingsTitle">Pengaturan</h2>
+        <button
+          class="iconButton close"
+          type="button"
+          aria-label="Tutup tanpa menyimpan"
+          title="Tutup"
+        >
+          <svg class="ic"><use href="#ic-close" /></svg>
+        </button>
+      </header>
+      <div
+        class="sheetBody"
+        id="settingsContent"
+        tabindex="0"
+        role="region"
+        aria-label="Pilihan subtitle dan panel"
+      >
+        <div class="sheetInner">
+          <label class="setting"
+            >Bahasa antarmuka
+            <span class="themeChoice">
+              <svg class="ic langIcon" aria-hidden="true"><use href="#ic-globe" /></svg>
+              <select id="uiLang" class="dropdown">
+                <option value="system">Ikuti sistem</option>
+                <option value="id">Bahasa Indonesia</option>
+                <option value="en">English</option>
+              </select>
+              <svg class="ic tiny" aria-hidden="true"><use href="#ic-down" /></svg>
+            </span>
+          </label>
+          <label class="setting overlaySetting"
+            ><span>Subtitle di video</span><input id="overlay" type="checkbox" class="switch"
+          /></label>
+          <div id="appearance">
+            <div id="sampleStage" role="group" aria-label="Contoh subtitle dengan font Lora">
+              <svg
+                class="horizon"
+                aria-hidden="true"
+                viewBox="0 0 340 130"
+                preserveAspectRatio="xMidYMid slice"
+              >
+                <defs>
+                  <linearGradient id="sky" x1="0" x2="0.18" y1="0" y2="1">
+                    <stop stop-color="#44395a" />
+                    <stop offset=".44" stop-color="#b96769" />
+                    <stop offset=".74" stop-color="#fda660" />
+                    <stop offset="1" stop-color="#fddb99" />
+                  </linearGradient>
+                  <radialGradient id="haze">
+                    <stop stop-color="#ffdf86" />
+                    <stop offset="1" stop-color="#ed905c" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="ridge" x1="0" x2=".1" y1="0" y2="1">
+                    <stop stop-color="#362e47" />
+                    <stop offset="1" stop-color="#181a33" />
+                  </linearGradient>
+                </defs>
+                <path fill="url(#sky)" d="M0 0h340v130H0z" />
+                <ellipse cx="222" cy="63" rx="110" ry="74" fill="url(#haze)" />
+                <circle cx="222" cy="61" r="16" fill="#ffebbb" />
+                <path
+                  d="M0 47q21 7 37 8l35 1-30 3-42 1M176 42l34-3 34 3M223 56l89-3-41 4"
+                  fill="#fbe6b9"
+                  opacity=".25"
+                />
+                <path
+                  d="m0 62 28 4 25 9 59-19 15 4 22 11 18-3 23 7 35-11 38-9 23 4 40-14 14 2v83H0z"
+                  fill="#965568"
+                />
+                <path
+                  d="m0 58 27-5 17 4 18 10 36 7 37 13 17-7 11 3 14-6 23 3 29-4 18-5 15 2 50-17 28 7v67H0z"
+                  fill="#583e5d"
+                />
+                <path
+                  d="M0 66q16-1 45 9l28 4 55 16 47-4 36 2 53-4q33-3 76-24v65H0z"
+                  fill="url(#ridge)"
+                />
+                <path
+                  d="M0 84q39 5 91 21t135 4q36-4 58-16l56-16v53H0z"
+                  fill="#121629"
+                  opacity=".81"
+                />
+                <path
+                  d="M127 43q4-1 7 3 1-4 6-5m10-9q3 0 5 3 2-3 5-3m-54 1q3-1 5 2 1-3 4-4"
+                  stroke="#3b2843"
+                  stroke-width="1.1"
+                  fill="none"
+                />
+              </svg>
+              <span class="sampleName">Lora</span>
+              <button
+                type="button"
+                id="replaySample"
+                title="Putar ulang contoh"
+                aria-label="Putar ulang contoh"
+              >
+                <svg class="ic"><use href="#ic-replay" /></svg>
+              </button>
+              <span id="sampleText"></span>
+            </div>
+            <fieldset id="motion">
+              <legend>Cara tampil</legend>
+              <div class="segments">
+                <input type="radio" id="motionWord" name="motion" value="word" /><label
+                  for="motionWord"
+                  >Per kata</label
+                >
+                <input type="radio" id="motionLetter" name="motion" value="letter" /><label
+                  for="motionLetter"
+                  >Per huruf</label
+                >
+                <input type="radio" id="motionInstant" name="motion" value="instant" /><label
+                  for="motionInstant"
+                  >Langsung</label
+                >
+              </div>
+            </fieldset>
+            <div class="styleChoices">
+              <label
+                >Tempo<span
+                  ><select id="pace" class="dropdown">
+                    <option value="slow">Santai</option>
+                    <option value="normal">Normal</option>
+                    <option value="fast">Cepat</option></select
+                  ><svg class="ic tiny"><use href="#ic-down" /></svg></span
+              ></label>
+              <label
+                >Ukuran<span
+                  ><select id="size" class="dropdown">
+                    <option value="small">Kecil</option>
+                    <option value="medium">Sedang</option>
+                    <option value="large">Besar</option></select
+                  ><svg class="ic tiny"><use href="#ic-down" /></svg></span
+              ></label>
+              <label
+                >Posisi<span
+                  ><select id="position" class="dropdown">
+                    <option value="low">Rendah</option>
+                    <option value="auto">Auto</option>
+                    <option value="high">Tinggi</option></select
+                  ><svg class="ic tiny"><use href="#ic-down" /></svg></span
+              ></label>
+            </div>
+            <p id="reducedHint" class="quiet" hidden>
+              Gerakan dikurangi di perangkat ini. Subtitle tampil langsung.
+            </p>
+          </div>
+          <label class="setting"
+            ><span>Teks asli di panel</span><input id="showOriginal" type="checkbox" class="switch"
+          /></label>
+          <label class="setting"
+            >Tema panel
+            <span class="themeChoice">
+              <svg class="ic themeIcon" aria-hidden="true"><use href="#ic-auto" /></svg>
+              <select id="theme" class="dropdown">
+                <option value="auto">Sistem</option>
+                <option value="light">Terang</option>
+                <option value="dark">Gelap</option>
+              </select>
+              <svg class="ic tiny" aria-hidden="true"><use href="#ic-down" /></svg>
+            </span>
+          </label>
+          <details id="vocabulary">
+            <summary>
+              Nama dan istilah khusus<svg class="ic tiny"><use href="#ic-down" /></svg>
+            </summary>
+            <textarea
+              id="terms"
+              aria-label="Nama dan istilah khusus"
+              rows="2"
+              maxlength="500"
+              placeholder="Misalnya: Aoi, Shibuya, akustik"
+            ></textarea>
+            <small
+              >Petunjuk pengenalan suara, dipisah koma. Maksimal 12 istilah. Dikirim ke Gemini saat
+              sesi suara berikutnya.</small
+            >
+          </details>
+          <p class="quiet" id="settingsHint">Hentikan sesi untuk mengganti bahasa atau sumber.</p>
+        </div>
+      </div>
+      <footer class="saveBar">
+        <button type="button" id="saveSettings" class="primary">Simpan</button>
+      </footer>
+    </dialog>
+    <dialog id="history" aria-labelledby="historyTitle">
+      <header class="sheetHead">
+        <h2 id="historyTitle">Riwayat ucapan</h2>
+        <button class="iconButton close" aria-label="Tutup">
+          <svg class="ic"><use href="#ic-close" /></svg>
+        </button>
+      </header>
+      <div
+        class="sheetBody"
+        id="historyContent"
+        tabindex="0"
+        role="region"
+        aria-label="Daftar ucapan terakhir"
+      >
+        <div class="sheetInner">
+          <p class="quiet">Maksimal 30 ucapan terakhir. Dihapus saat sesi berakhir.</p>
+          <ol id="historyList"></ol>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="help" aria-labelledby="helpTitle">
+      <header class="sheetHead">
+        <h2 id="helpTitle">Cara memasang Sela</h2>
+        <button class="iconButton close" aria-label="Tutup">
+          <svg class="ic"><use href="#ic-close" /></svg>
+        </button>
+      </header>
+      <div
+        class="sheetBody"
+        id="helpContent"
+        tabindex="0"
+        role="region"
+        aria-label="Petunjuk instalasi"
+      >
+        <div class="sheetInner">
+          <ol class="steps">
+            <li>
+              <b>Pasang extension Sela.</b>
+              <p data-i18n-html="help.step1">
+                Di Chrome desktop 116+, buka <code>chrome://extensions</code>. Aktifkan
+                <strong>Mode developer</strong>, pilih <strong>Load unpacked</strong> lalu pilih
+                folder <code>extension</code> dari ZIP Sela.
+              </p>
+            </li>
+            <li>
+              <b>Pasang Sela Desktop.</b>
+              <p data-i18n-html="help.step2">
+                Unduh dan pasang aplikasi <strong>Sela Desktop</strong> untuk Linux, Windows, atau
+                macOS (Apple Silicon &amp; Intel). Buat kunci di
+                <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer"
+                  >Google AI Studio</a
+                >
+                bila belum punya — jangan kirim kuncinya lewat chat.
+              </p>
+            </li>
+            <li>
+              <b>Jalankan penghubung dari aplikasi.</b>
+              <p data-i18n-html="help.step3">
+                Buka Sela Desktop, tempel kunci Gemini di langkah pertama (atau tab
+                <strong>Kunci</strong>), lalu tekan <strong>Jalankan penghubung</strong>. Biarkan
+                aplikasi tetap terbuka; jendela boleh diperkecil ke tray.
+              </p>
+            </li>
+            <li>
+              <b>Buka satu siaran LIVE.</b>
+              <p data-i18n-html="help.step4">
+                Pilih siaran TikTok LIVE (<code>www.tiktok.com/@nama/live</code>), Twitch
+                (<code>www.twitch.tv/channel</code>), atau YouTube LIVE
+                (<code>www.youtube.com/watch?v=...</code>). Tampilkan komentar, aktifkan suara, klik
+                ikon Sela lalu <strong>Mulai terjemahan</strong>.
+              </p>
+            </li>
+          </ol>
+          <p class="quiet">
+            Gunakan hanya untuk siaran yang boleh Anda proses. Google menerima data yang dipilih
+            sesuai paket API. Audio mencakup seluruh tab, termasuk musik dan tamu. AI dapat salah
+            menerjemahkan.
+          </p>
+        </div>
+      </div>
+      <footer class="saveBar"><button class="primary close">Mengerti</button></footer>
+    </dialog>
+    <script src="i18n.js"></script>
+    <script type="module" src="panel.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Sela — LIVE Translator"
+  },
+  "extDescription": {
+    "message": "Read live translations of host audio and LIVE comments on TikTok LIVE, Twitch, and YouTube LIVE. Requires the Sela bridge and a Gemini API key."
+  },
+  "actionTitle": {
+    "message": "Open Sela for LIVE"
+  }
+}

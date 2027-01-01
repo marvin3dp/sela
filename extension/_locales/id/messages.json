@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Sela — Penerjemah LIVE"
+  },
+  "extDescription": {
+    "message": "Baca terjemahan suara host dan komentar LIVE di TikTok LIVE, Twitch, dan YouTube LIVE. Memerlukan penghubung Sela di komputer Anda dan kunci Gemini API."
+  },
+  "actionTitle": {
+    "message": "Buka Sela untuk LIVE"
+  }
+}

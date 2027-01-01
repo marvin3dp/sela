@@ -1,0 +1,3665 @@
+<!doctype html>
+<html lang="id" data-theme="dark" data-motion="full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Sela — Signal Desk</title>
+    <link rel="icon" type="image/svg+xml" href="assets/sela.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Icons: Lucide (lucide.dev), ISC License -->
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="0"
+      height="0"
+      style="position:absolute;width:0;height:0;overflow:hidden"
+      aria-hidden="true"
+    >
+      <!-- Provider brand marks (see assets/Brands-NOTICE.txt): trademarks of their owners -->
+      <symbol id="b-google" viewBox="0 0 24 24">
+        <g transform="translate(2.3212 2.0866) scale(0.072176)">
+          <defs>
+            <linearGradient id="bg-a">
+              <stop offset="0" stop-color="#0fbc5c" />
+              <stop offset="1" stop-color="#0cba65" />
+            </linearGradient>
+            <linearGradient id="bg-g">
+              <stop offset=".2312727" stop-color="#0fbc5f" />
+              <stop offset=".3115468" stop-color="#0fbc5f" />
+              <stop offset=".3660131" stop-color="#0fbc5e" />
+              <stop offset=".4575163" stop-color="#0fbc5d" />
+              <stop offset=".540305" stop-color="#12bc58" />
+              <stop offset=".6993464" stop-color="#28bf3c" />
+              <stop offset=".7712418" stop-color="#38c02b" />
+              <stop offset=".8605665" stop-color="#52c218" />
+              <stop offset=".9150327" stop-color="#67c30f" />
+              <stop offset="1" stop-color="#86c504" />
+            </linearGradient>
+            <linearGradient id="bg-h">
+              <stop offset=".1416122" stop-color="#1abd4d" />
+              <stop offset=".2475151" stop-color="#6ec30d" />
+              <stop offset=".3115468" stop-color="#8ac502" />
+              <stop offset=".3660131" stop-color="#a2c600" />
+              <stop offset=".4456735" stop-color="#c8c903" />
+              <stop offset=".540305" stop-color="#ebcb03" />
+              <stop offset=".6156363" stop-color="#f7cd07" />
+              <stop offset=".6993454" stop-color="#fdcd04" />
+              <stop offset=".7712418" stop-color="#fdce05" />
+              <stop offset=".8605661" stop-color="#ffce0a" />
+            </linearGradient>
+            <linearGradient id="bg-f">
+              <stop offset=".3159041" stop-color="#ff4c3c" />
+              <stop offset=".6038179" stop-color="#ff692c" />
+              <stop offset=".7268366" stop-color="#ff7825" />
+              <stop offset=".884534" stop-color="#ff8d1b" />
+              <stop offset="1" stop-color="#ff9f13" />
+            </linearGradient>
+            <linearGradient id="bg-b">
+              <stop offset=".2312727" stop-color="#ff4541" />
+              <stop offset=".3115468" stop-color="#ff4540" />
+              <stop offset=".4575163" stop-color="#ff4640" />
+              <stop offset=".540305" stop-color="#ff473f" />
+              <stop offset=".6993464" stop-color="#ff5138" />
+              <stop offset=".7712418" stop-color="#ff5b33" />
+              <stop offset=".8605665" stop-color="#ff6c29" />
+              <stop offset="1" stop-color="#ff8c18" />
+            </linearGradient>
+            <linearGradient id="bg-d">
+              <stop offset=".4084578" stop-color="#fb4e5a" />
+              <stop offset="1" stop-color="#ff4540" />
+            </linearGradient>
+            <linearGradient id="bg-c">
+              <stop offset=".1315461" stop-color="#0cba65" />
+              <stop offset=".2097843" stop-color="#0bb86d" />
+              <stop offset=".2972969" stop-color="#09b479" />
+              <stop offset=".3962575" stop-color="#08ad93" />
+              <stop offset=".4771242" stop-color="#0aa6a9" />
+              <stop offset=".5684245" stop-color="#0d9cc6" />
+              <stop offset=".667385" stop-color="#1893dd" />
+              <stop offset=".7687273" stop-color="#258bf1" />
+              <stop offset=".8585063" stop-color="#3086ff" />
+            </linearGradient>
+            <linearGradient id="bg-e">
+              <stop offset=".3660131" stop-color="#ff4e3a" />
+              <stop offset=".4575163" stop-color="#ff8a1b" />
+              <stop offset=".540305" stop-color="#ffa312" />
+              <stop offset=".6156363" stop-color="#ffb60c" />
+              <stop offset=".7712418" stop-color="#ffcd0a" />
+              <stop offset=".8605665" stop-color="#fecf0a" />
+              <stop offset=".9150327" stop-color="#fecf08" />
+              <stop offset="1" stop-color="#fdcd01" />
+            </linearGradient>
+            <linearGradient
+              xlink:href="#bg-a"
+              id="bg-s"
+              x1="219.6997"
+              y1="329.5351"
+              x2="254.4673"
+              y2="329.5351"
+              gradientUnits="userSpaceOnUse"
+            />
+            <radialGradient
+              xlink:href="#bg-b"
+              id="bg-m"
+              gradientUnits="userSpaceOnUse"
+              gradientTransform="matrix(-1.936885,1.043001,1.455731,2.555422,290.5254,-400.6338)"
+              cx="109.6267"
+              cy="135.8619"
+              fx="109.6267"
+              fy="135.8619"
+              r="71.46001"
+            />
+            <radialGradient
+              xlink:href="#bg-c"
+              id="bg-n"
+              gradientUnits="userSpaceOnUse"
+              gradientTransform="matrix(-3.512595,-4.45809,-1.692547,1.260616,870.8006,191.554)"
+              cx="45.25866"
+              cy="279.2738"
+              fx="45.25866"
+              fy="279.2738"
+              r="71.46001"
+            />
+            <radialGradient
+              xlink:href="#bg-d"
+              id="bg-l"
+              cx="304.0166"
+              cy="118.0089"
+              fx="304.0166"
+              fy="118.0089"
+              r="47.85445"
+              gradientTransform="matrix(2.064353,-4.926832e-6,-2.901531e-6,2.592041,-297.6788,-151.7469)"
+              gradientUnits="userSpaceOnUse"
+            />
+            <radialGradient
+              xlink:href="#bg-e"
+              id="bg-o"
+              gradientUnits="userSpaceOnUse"
+              gradientTransform="matrix(-0.2485783,2.083138,2.962486,0.3341668,-255.1463,-331.1636)"
+              cx="181.001"
+              cy="177.2013"
+              fx="181.001"
+              fy="177.2013"
+              r="71.46001"
+            />
+            <radialGradient
+              xlink:href="#bg-f"
+              id="bg-p"
+              cx="207.6733"
+              cy="108.0972"
+              fx="207.6733"
+              fy="108.0972"
+              r="41.1025"
+              gradientTransform="matrix(-1.249206,1.343263,-3.896837,-3.425693,880.5011,194.9051)"
+              gradientUnits="userSpaceOnUse"
+            />
+            <radialGradient
+              xlink:href="#bg-g"
+              id="bg-r"
+              gradientUnits="userSpaceOnUse"
+              gradientTransform="matrix(-1.936885,-1.043001,1.455731,-2.555422,290.5254,838.6834)"
+              cx="109.6267"
+              cy="135.8619"
+              fx="109.6267"
+              fy="135.8619"
+              r="71.46001"
+            />
+            <radialGradient
+              xlink:href="#bg-h"
+              id="bg-j"
+              gradientUnits="userSpaceOnUse"
+              gradientTransform="matrix(-0.081402,-1.93722,2.926737,-0.1162508,-215.1345,632.8606)"
+              cx="154.8697"
+              cy="145.9691"
+              fx="154.8697"
+              fy="145.9691"
+              r="71.46001"
+            />
+            <filter
+              id="bg-q"
+              x="-.04842873"
+              y="-.0582241"
+              width="1.096857"
+              height="1.116448"
+              color-interpolation-filters="sRGB"
+            >
+              <feGaussianBlur stdDeviation="1.700914" />
+            </filter>
+            <filter
+              id="bg-k"
+              x="-.01670084"
+              y="-.01009856"
+              width="1.033402"
+              height="1.020197"
+              color-interpolation-filters="sRGB"
+            >
+              <feGaussianBlur stdDeviation=".2419367" />
+            </filter>
+            <clipPath clipPathUnits="userSpaceOnUse" id="bg-i">
+              <path
+                d="M371.3784 193.2406H237.0825v53.4375h77.167c-1.2405 7.5627-4.0259 15.0024-8.1049 21.7862-4.6734 7.7723-10.4511 13.6895-16.373 18.1957-17.7389 13.4983-38.42 16.2584-52.7828 16.2584-36.2824 0-67.2833-23.2865-79.2844-54.9287-.4843-1.1482-.8059-2.3344-1.1975-3.5068-2.652-8.0533-4.101-16.5825-4.101-25.4474 0-9.226 1.5691-18.0575 4.4301-26.3985 11.2851-32.8967 42.9849-57.4674 80.1789-57.4674 7.4811 0 14.6854.8843 21.5173 2.6481 15.6135 4.0309 26.6578 11.9698 33.4252 18.2494l40.834-39.7111c-24.839-22.616-57.2194-36.3201-95.8444-36.3201-30.8782-.00066-59.3863 9.55308-82.7477 25.6992-18.9454 13.0941-34.4833 30.6254-44.9695 50.9861-9.75366 18.8785-15.09441 39.7994-15.09441 62.2934 0 22.495 5.34891 43.6334 15.10261 62.3374v.126c10.3023 19.8567 25.3678 36.9537 43.6783 49.9878 15.9962 11.3866 44.6789 26.5516 84.0307 26.5516 22.6301 0 42.6867-4.0517 60.3748-11.6447 12.76-5.4775 24.0655-12.6217 34.3012-21.8036 13.5247-12.1323 24.1168-27.1388 31.3465-44.4041 7.2297-17.2654 11.097-36.7895 11.097-57.957 0-9.858-.9971-19.8694-2.6881-28.9684Z"
+                fill="#000"
+              />
+            </clipPath>
+          </defs>
+          <g transform="matrix(0.957922,0,0,0.985255,-90.17436,-78.85577)">
+            <g clip-path="url(#bg-i)">
+              <path
+                d="M92.07563 219.9585c.14844 22.14 6.5014 44.983 16.11767 63.4234v.1269c6.9482 13.3919 16.4444 23.9704 27.2604 34.4518l65.326-23.67c-12.3593-6.2344-14.2452-10.0546-23.1048-17.0253-9.0537-9.0658-15.8015-19.4735-20.0038-31.677h-.1693l.1693-.1269c-2.7646-8.0587-3.0373-16.6129-3.1393-25.5029Z"
+                fill="url(#bg-j)"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="M237.0835 79.02491c-6.4568 22.52569-3.988 44.42139 0 57.16129 7.4561.0055 14.6388.8881 21.4494 2.6464 15.6135 4.0309 26.6566 11.97 33.424 18.2496l41.8794-40.7256c-24.8094-22.58904-54.6663-37.2961-96.7528-37.33169Z"
+                fill="url(#bg-l)"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="M236.9434 78.84678c-31.6709-.00068-60.9107 9.79833-84.8718 26.35902-8.8968 6.149-17.0612 13.2521-24.3311 21.1509-1.9045 17.7429 14.2569 39.5507 46.2615 39.3702 15.5284-17.9373 38.4946-29.5427 64.0561-29.5427.0233 0 .046.0019.0693.002l-1.0439-57.33536c-.0472-.00003-.0929-.00406-.1401-.00406Z"
+                fill="url(#bg-m)"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="m341.4751 226.3788-28.2685 19.2848c-1.2405 7.5627-4.0278 15.0023-8.1068 21.7861-4.6734 7.7723-10.4506 13.6898-16.3725 18.196-17.7022 13.4704-38.3286 16.2439-52.6877 16.2553-14.8415 25.1018-17.4435 37.6749 1.0439 57.9342 22.8762-.0167 43.157-4.1174 61.0458-11.7965 12.9312-5.551 24.3879-12.7913 34.7609-22.0964 13.7061-12.295 24.4421-27.5034 31.7688-45.0003 7.3267-17.497 11.2446-37.2822 11.2446-58.7336Z"
+                fill="url(#bg-n)"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="M234.9956 191.2104v57.4981h136.0062c1.1962-7.8745 5.1523-18.0644 5.1523-26.5001 0-9.858-.9963-21.899-2.6873-30.998Z"
+                fill="#3086ff"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="M128.3894 124.3268c-8.393 9.1191-15.5632 19.326-21.2483 30.3646-9.75351 18.8785-15.09402 41.8295-15.09402 64.3235 0 .317.02642.6271.02855.9436 4.31953 8.2244 59.66647 6.6495 62.45617 0-.0035-.3103-.0387-.6128-.0387-.9238 0-9.226 1.5696-16.0262 4.4306-24.3672 3.5294-10.2885 9.0557-19.7628 16.1223-27.9257 1.6019-2.0309 5.8748-6.3969 7.1214-9.0157.4749-.9975-.8621-1.5574-.9369-1.9085-.0836-.3927-1.8762-.0769-2.2778-.3694-1.2751-.9288-3.8001-1.4138-5.3334-1.8449-3.2772-.9215-8.7085-2.9536-11.7252-5.0601-9.5357-6.6586-24.417-14.6122-33.5047-24.2164Z"
+                fill="url(#bg-o)"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="M162.0989 155.8569c22.1123 13.3013 28.4714-6.7139 43.173-12.9771L179.698 90.21568c-9.4075 3.92642-18.2957 8.80465-26.5426 14.50442-12.316 8.5122-23.192 18.8995-32.1763 30.7204Z"
+                fill="url(#bg-p)"
+                filter="url(#bg-q)"
+              />
+              <path
+                d="M171.0987 290.222c-29.6829 10.6413-34.3299 11.023-37.0622 29.2903 5.2213 5.0597 10.8312 9.74 16.7926 13.9835 15.9962 11.3867 46.766 26.5517 86.1178 26.5517.0462 0 .0904-.004.1366-.004v-59.1574c-.0298.0001-.064.002-.0938.002-14.7359 0-26.5113-3.8435-38.5848-10.5273-2.9768-1.6479-8.3775 2.7772-11.1229.799-3.7865-2.7284-12.8991 2.3508-16.1833-.9378Z"
+                fill="url(#bg-r)"
+                filter="url(#bg-k)"
+              />
+              <path
+                d="M219.6997 299.0227v59.9959c5.506.6402 11.2361 1.0289 17.2472 1.0289 6.0259 0 11.8556-.3073 17.5204-.8723v-59.7481c-6.3482 1.0777-12.3272 1.461-17.4776 1.461-5.9318 0-11.7005-.6858-17.29-1.8654Z"
+                opacity=".5"
+                fill="url(#bg-s)"
+                filter="url(#bg-k)"
+              />
+            </g>
+          </g>
+        </g>
+      </symbol>
+      <symbol id="b-anthropic" viewBox="0 0 24 24">
+        <g transform="translate(1.0000 4.2451) scale(0.238612)">
+          <path
+            fill="currentColor"
+            d="M66.5,0H52.4l25.7,65h14.1L66.5,0z M25.7,0L0,65h14.4l5.3-13.6h26.9L51.8,65h14.4L40.5,0C40.5,0,25.7,0,25.7,0z&#xA;&#x9; M24.3,39.3l8.8-22.8l8.8,22.8H24.3z"
+          />
+        </g>
+      </symbol>
+      <symbol id="b-deepseek" viewBox="0 0 24 24">
+        <g transform="translate(1.0000 1.1375) scale(0.916667)">
+          <path
+            fill="#4D6BFE"
+            d="M23.748 4.482c-.254-.124-.364.113-.512.234-.051.039-.094.09-.137.136-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.156-.708-.311-.955-.65-.172-.241-.219-.51-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.093.172.187.129.323-.082.28-.18.552-.266.833-.055.179-.137.217-.329.14a5.526 5.526 0 0 1-1.736-1.18c-.857-.828-1.631-1.742-2.597-2.458a11.365 11.365 0 0 0-.689-.471c-.985-.957.13-1.743.388-1.836.27-.098.093-.432-.779-.428-.872.004-1.67.295-2.687.684a3.055 3.055 0 0 1-.465.137 9.597 9.597 0 0 0-2.883-.102c-1.885.21-3.39 1.102-4.497 2.623C.082 8.606-.231 10.684.152 12.85c.403 2.284 1.569 4.175 3.36 5.653 1.858 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.133-.284 4.994-1.86.47.234.962.327 1.78.397.63.059 1.236-.03 1.705-.128.735-.156.684-.837.419-.961-2.155-1.004-1.682-.595-2.113-.926 1.096-1.296 2.746-2.642 3.392-7.003.05-.347.007-.565 0-.845-.004-.17.035-.237.23-.256a4.173 4.173 0 0 0 1.545-.475c1.396-.763 1.96-2.015 2.093-3.517.02-.23-.004-.467-.247-.588zM11.581 18c-2.089-1.642-3.102-2.183-3.52-2.16-.392.024-.321.471-.235.763.09.288.207.486.371.739.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.167-1.361-.802-2.5-1.86-3.301-3.307-.774-1.393-1.224-2.887-1.298-4.482-.02-.386.093-.522.477-.592a4.696 4.696 0 0 1 1.529-.039c2.132.312 3.946 1.265 5.468 2.774.868.86 1.525 1.887 2.202 2.891.72 1.066 1.494 2.082 2.48 2.914.348.292.625.514.891.677-.802.09-2.14.11-3.054-.614zm1-6.44a.306.306 0 0 1 .415-.287.302.302 0 0 1 .2.288.306.306 0 0 1-.31.307.303.303 0 0 1-.304-.308zm3.11 1.596c-.2.081-.399.151-.59.16a1.245 1.245 0 0 1-.798-.254c-.274-.23-.47-.358-.552-.758a1.73 1.73 0 0 1 .016-.588c.07-.327-.008-.537-.239-.727-.187-.156-.426-.199-.688-.199a.559.559 0 0 1-.254-.078.253.253 0 0 1-.114-.358c.028-.054.16-.186.192-.21.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.391.451.462.576.685.914.176.265.336.537.445.848.067.195-.019.354-.25.452z"
+          />
+        </g>
+      </symbol>
+      <symbol id="b-deepgram" viewBox="0 0 24 24">
+        <g transform="translate(-6.7637 -7.1894) scale(0.076834)">
+          <path
+            fill="currentColor"
+            d="M114.06,350.89c40.46-8.43,48.55-24.61,48.55-69.12v-64.06c0-44.5-8.09-60.69-48.55-69.12l7.42-23.6c31.02,6.74,45.52,6.74,60.01,6.74,11.8,0,23.6-1.35,35.06-2.7s22.93-2.7,35.06-2.7c69.79,0,122.72,51.92,122.72,123.4s-52.93,123.4-122.72,123.4c-12.14,0-23.6-1.35-35.06-2.7-11.46-1.35-23.26-2.7-35.06-2.7-14.5,0-29,0-60.01,6.74l-7.42-23.6v.02ZM251.62,346.51c46.87,0,74.17-36.08,74.17-96.76s-27.31-96.76-74.17-96.76c-28.99,0-47.2,15.85-47.2,64.73v64.06c0,48.89,18.21,64.73,47.2,64.73h0Z"
+          />
+        </g>
+      </symbol>
+      <symbol id="b-openai" viewBox="0 0 24 24">
+        <g transform="translate(-2.8998 -2.8688) scale(0.041314)">
+          <path
+            fill="currentColor"
+            d="M304.246 294.611V249.028C304.246 245.189 305.687 242.309 309.044 240.392L400.692 187.612C413.167 180.415 428.042 177.058 443.394 177.058C500.971 177.058 537.44 221.682 537.44 269.182C537.44 272.54 537.44 276.379 536.959 280.218L441.954 224.558C436.197 221.201 430.437 221.201 424.68 224.558L304.246 294.611ZM518.245 472.145V363.224C518.245 356.505 515.364 351.707 509.608 348.349L389.174 278.296L428.519 255.743C431.877 253.826 434.757 253.826 438.115 255.743L529.762 308.523C556.154 323.879 573.905 356.505 573.905 388.171C573.905 424.636 552.315 458.225 518.245 472.141V472.145ZM275.937 376.182L236.592 353.152C233.235 351.235 231.794 348.354 231.794 344.515V238.956C231.794 187.617 271.139 148.749 324.4 148.749C344.555 148.749 363.264 155.468 379.102 167.463L284.578 222.164C278.822 225.521 275.942 230.319 275.942 237.039V376.186L275.937 376.182ZM360.626 425.122L304.246 393.455V326.283L360.626 294.616L417.002 326.283V393.455L360.626 425.122ZM396.852 570.989C376.698 570.989 357.989 564.27 342.151 552.276L436.674 497.574C442.431 494.217 445.311 489.419 445.311 482.699V343.552L485.138 366.582C488.495 368.499 489.936 371.379 489.936 375.219V480.778C489.936 532.117 450.109 570.985 396.852 570.985V570.989ZM283.134 463.99L191.486 411.211C165.094 395.854 147.343 363.229 147.343 331.562C147.343 294.616 169.415 261.509 203.48 247.593V356.991C203.48 363.71 206.361 368.508 212.117 371.866L332.074 441.437L292.729 463.99C289.372 465.907 286.491 465.907 283.134 463.99ZM277.859 542.68C223.639 542.68 183.813 501.895 183.813 451.514C183.813 447.675 184.294 443.836 184.771 439.997L279.295 494.698C285.051 498.056 290.812 498.056 296.568 494.698L417.002 425.127V470.71C417.002 474.549 415.562 477.429 412.204 479.346L320.557 532.126C308.081 539.323 293.206 542.68 277.854 542.68H277.859ZM396.852 599.776C454.911 599.776 503.37 558.513 514.41 503.812C568.149 489.896 602.696 439.515 602.696 388.176C602.696 354.587 588.303 321.962 562.392 298.45C564.791 288.373 566.231 278.296 566.231 268.224C566.231 199.611 510.571 148.267 446.274 148.267C433.322 148.267 420.846 150.184 408.37 154.505C386.775 133.392 357.026 119.958 324.4 119.958C266.342 119.958 217.883 161.22 206.843 215.921C153.104 229.837 118.557 280.218 118.557 331.557C118.557 365.146 132.95 397.771 158.861 421.283C156.462 431.36 155.022 441.437 155.022 451.51C155.022 520.123 210.682 571.466 274.978 571.466C287.931 571.466 300.407 569.549 312.883 565.228C334.473 586.341 364.222 599.776 396.852 599.776Z"
+          />
+        </g>
+      </symbol>
+      <symbol id="b-tiktok" viewBox="0 0 24 24">
+        <g transform="translate(3.158 2) scale(0.050167)">
+          <path
+            fill="#25f4ee"
+            d="M137.17,156.98v-15.56c-5.34-.73-10.76-1.18-16.29-1.18C54.23,140.24,0,194.47,0,261.13c0,40.9,20.43,77.09,51.61,98.97-20.12-21.6-32.46-50.53-32.46-82.31,0-65.7,52.69-119.28,118.03-120.81Z"
+          />
+          <path
+            fill="#25f4ee"
+            d="M140.02,333c29.74,0,54-23.66,55.1-53.13l.11-263.2h48.08c-1-5.41-1.55-10.97-1.55-16.67h-65.67l-.11,263.2c-1.1,29.47-25.36,53.13-55.1,53.13-9.24,0-17.95-2.31-25.61-6.34,10.03,13.91,26.33,23.01,44.75,23.01Z"
+          />
+          <path
+            fill="#25f4ee"
+            d="M333.13,106v-14.63c-18.34,0-35.43-5.45-49.76-14.8,12.76,14.65,30.09,25.22,49.76,29.43Z"
+          />
+          <path
+            fill="#fe2c55"
+            d="M283.38,76.57c-13.98-16.05-22.47-37-22.47-59.91h-17.59c4.63,25.02,19.48,46.49,40.06,59.91Z"
+          />
+          <path
+            fill="#fe2c55"
+            d="M120.88,205.92c-30.44,0-55.21,24.77-55.21,55.21,0,21.2,12.03,39.62,29.6,48.86-6.55-9.08-10.45-20.18-10.45-32.2,0-30.44,24.77-55.21,55.21-55.21,5.68,0,11.13,.94,16.29,2.55v-67.05c-5.34-.73-10.76-1.18-16.29-1.18-.96,0-1.9,.05-2.85,.07v51.49c-5.16-1.61-10.61-2.55-16.29-2.55Z"
+          />
+          <path
+            fill="#fe2c55"
+            d="M333.13,106v51.04c-34.05,0-65.61-10.89-91.37-29.38v133.47c0,66.66-54.23,120.88-120.88,120.88-25.76,0-49.64-8.12-69.28-21.91,22.08,23.71,53.54,38.57,88.42,38.57,66.66,0,120.88-54.23,120.88-120.88V144.33c25.76,18.49,57.32,29.38,91.37,29.38V108.03c-6.57,0-12.97-.71-19.14-2.03Z"
+          />
+          <path
+            fill="currentColor"
+            d="M241.76,261.13V127.66c25.76,18.49,57.32,29.38,91.37,29.38v-51.04c-19.67-4.21-37-14.77-49.76-29.43-20.58-13.42-35.43-34.88-40.06-59.91h-48.08l-.11,263.2c-1.1,29.47-25.36,53.13-55.1,53.13-18.42,0-34.72-9.1-44.75-23.01-17.57-9.25-29.6-27.67-29.6-48.86,0-30.44,24.77-55.21,55.21-55.21,5.68,0,11.13,.94,16.29,2.55v-51.49c-65.34,1.53-118.03,55.11-118.03,120.81,0,31.78,12.34,60.71,32.46,82.31,19.63,13.78,43.52,21.91,69.28,21.91,66.65,0,120.88-54.23,120.88-120.88Z"
+          />
+        </g>
+      </symbol>
+      <symbol id="b-youtube" viewBox="0 0 24 24">
+        <g transform="translate(1 4.246) scale(0.09375)">
+          <g transform="matrix(1.3333333 0 0 -1.3333333 0 165.33333)">
+            <g transform="scale(0.1)">
+              <path
+                fill="#ED1D24"
+                d="m 1723.22,1046.37 c -20.24,76.22 -79.87,136.24 -155.6,156.61 C 1430.37,1240 880,1240 880,1240 c 0,0 -550.367,0 -687.621,-37.02 C 116.656,1182.61 57.0156,1122.59 36.7773,1046.37 0,908.227 0,620 0,620 0,620 0,331.777 36.7773,193.621 57.0156,117.41 116.656,57.3906 192.379,37.0117 329.633,0 880,0 880,0 c 0,0 550.37,0 687.62,37.0117 75.73,20.3789 135.36,80.3983 155.6,156.6093 C 1760,331.777 1760,620 1760,620 c 0,0 0,288.227 -36.78,426.37"
+              />
+              <path fill="#ffffff" d="m 700,358.313 460,261.675 -460,261.7 z" />
+            </g>
+          </g>
+        </g>
+      </symbol>
+      <symbol id="b-twitch" viewBox="0 0 24 24">
+        <g transform="translate(3.434 2) scale(0.0071425)">
+          <path
+            fill="#9146FF"
+            d="M500,0L0,500v1800h600v500l500-500h400l900-900V0H500z M2200,1300l-400,400h-400l-350,350v-350H600V200h1600    V1300z"
+          />
+          <rect x="1700" y="550" width="200" height="600" fill="#9146FF" />
+          <rect x="1150" y="550" width="200" height="600" fill="#9146FF" />
+        </g>
+      </symbol>
+      <symbol id="i-signal" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M2 10v3" />
+          <path d="M6 6v11" />
+          <path d="M10 3v18" />
+          <path d="M14 8v7" />
+          <path d="M18 5v13" />
+          <path d="M22 10v3" />
+        </g>
+      </symbol>
+      <symbol id="i-key" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+          />
+          <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" />
+        </g>
+      </symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            class="ic-pivot"
+            d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+          />
+          <circle class="ic-core" cx="12" cy="12" r="3" />
+        </g>
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+          <path
+            d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"
+          />
+        </g>
+      </symbol>
+      <symbol id="i-stop" viewBox="0 0 24 24">
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+          <rect width="18" height="18" x="3" y="3" rx="2" />
+        </g>
+      </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M15 3h6v6" />
+          <path class="ic-nudge" d="M10 14 21 3" />
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+        </g>
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+        </g>
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 12h14" />
+          <path d="M12 5v14" />
+        </g>
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M10 11v6" />
+          <path d="M14 11v6" />
+          <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6" />
+          <path d="M3 6h18" />
+          <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+        </g>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M20 6 9 17l-5-5" />
+        </g>
+      </symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            class="ic-core"
+            d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"
+          />
+          <g class="ic-mark">
+            <path d="M12 9v4" />
+            <path d="M12 17h.01" />
+          </g>
+        </g>
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 16v-4" />
+          <path d="M12 8h.01" />
+        </g>
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+          />
+          <path d="m9 12 2 2 4-4" />
+        </g>
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"
+          />
+        </g>
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2" />
+          <path d="M12 20v2" />
+          <path d="m4.93 4.93 1.41 1.41" />
+          <path d="m17.66 17.66 1.41 1.41" />
+          <path d="M2 12h2" />
+          <path d="M20 12h2" />
+          <path d="m6.34 17.66-1.41 1.41" />
+          <path d="m19.07 4.93-1.41 1.41" />
+        </g>
+      </symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="20" height="14" x="2" y="3" rx="2" />
+          <line x1="8" x2="16" y1="21" y2="21" />
+          <line x1="12" x2="12" y1="17" y2="21" />
+        </g>
+      </symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+          />
+          <path d="M16 9a5 5 0 0 1 0 6" />
+          <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
+        </g>
+      </symbol>
+      <symbol id="i-message" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+          />
+          <path d="M7 11h10" />
+          <path d="M7 15h6" />
+          <path d="M7 7h8" />
+        </g>
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 12h14" />
+          <path class="ic-nudge" d="m12 5 7 7-7 7" />
+        </g>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m9 18 6-6-6-6" />
+        </g>
+      </symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M5 12h14" />
+        </g>
+      </symbol>
+      <symbol id="i-square" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="18" height="18" x="3" y="3" rx="2" />
+        </g>
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path class="ic-blade-a" d="M18 6 6 18" />
+          <path class="ic-blade-b" d="m6 6 12 12" />
+        </g>
+      </symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path class="ic-pivot" d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+          <path class="ic-pivot" d="M21 3v5h-5" />
+          <path class="ic-pivot" d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+          <path class="ic-pivot" d="M8 16H3v5" />
+        </g>
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+          <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+        </g>
+      </symbol>
+      <symbol id="i-languages" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m5 8 6 6" />
+          <path d="m4 14 6-6 2-3" />
+          <path d="M2 5h12" />
+          <path d="M7 2h1" />
+          <path d="m22 22-5-10-5 10" />
+          <path d="M14 18h6" />
+        </g>
+      </symbol>
+      <symbol id="i-activity" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+          />
+        </g>
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 6v6l4 2" />
+        </g>
+      </symbol>
+      <symbol id="i-queue" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 5h.01" />
+          <path d="M3 12h.01" />
+          <path d="M3 19h.01" />
+          <path d="M8 5h13" />
+          <path d="M8 12h13" />
+          <path d="M8 19h13" />
+        </g>
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"
+          />
+          <circle cx="12" cy="12" r="3" />
+        </g>
+      </symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49"
+          />
+          <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" />
+          <path
+            d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"
+          />
+          <path d="m2 2 20 20" />
+        </g>
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m21 21-4.34-4.34" />
+          <circle cx="11" cy="11" r="8" />
+        </g>
+      </symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2"
+          />
+        </g>
+      </symbol>
+      <symbol id="i-command" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3" />
+        </g>
+      </symbol>
+      <symbol id="i-option" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M14 3h7" />
+          <path d="M3 3h5.28a1 1 0 0 1 .948.684l5.544 16.632a1 1 0 0 0 .949.684H21" />
+        </g>
+      </symbol>
+      <symbol id="i-panel-left-close" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="18" height="18" x="3" y="3" rx="2" />
+          <path d="M9 3v18" />
+          <path d="m16 15-3-3 3-3" />
+        </g>
+      </symbol>
+      <symbol id="i-panel-left-open" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <rect width="18" height="18" x="3" y="3" rx="2" />
+          <path d="M9 3v18" />
+          <path d="m14 9 3 3-3 3" />
+        </g>
+      </symbol>
+      <symbol id="i-puzzle" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"
+          />
+        </g>
+      </symbol>
+      <symbol id="i-database" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <ellipse cx="12" cy="5" rx="9" ry="3" />
+          <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+          <path d="M3 12a9 3 0 0 0 18 0" />
+        </g>
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <path d="m7 10 5 5 5-5" />
+          <path d="M12 15V3" />
+        </g>
+      </symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path class="ic-nudge" d="m15 18-6-6 6-6" />
+        </g>
+      </symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path class="ic-nudge" d="m9 18 6-6-6-6" />
+        </g>
+      </symbol>
+      <symbol id="i-chevrons-left" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m11 17-5-5 5-5" />
+          <path d="m18 17-5-5 5-5" />
+        </g>
+      </symbol>
+      <symbol id="i-chevrons-right" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m6 17 5-5-5-5" />
+          <path d="m13 17 5-5-5-5" />
+        </g>
+      </symbol>
+      <symbol id="i-history" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+          <path d="M3 3v5h5" />
+          <path d="M12 7v5l4 2" />
+        </g>
+      </symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path class="ic-bob" d="m6 9 6 6 6-6" />
+        </g>
+      </symbol>
+      <symbol id="i-file-spreadsheet" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+          />
+          <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+          <path d="M8 13h2" />
+          <path d="M14 13h2" />
+          <path d="M8 17h2" />
+          <path d="M14 17h2" />
+        </g>
+      </symbol>
+      <symbol id="i-gauge" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m12 14 4-4" />
+          <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+        </g>
+      </symbol>
+      <symbol id="i-route" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="6" cy="19" r="3" />
+          <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+          <circle cx="18" cy="5" r="3" />
+        </g>
+      </symbol>
+      <symbol id="i-plug" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 20v2" />
+          <path d="M12 2v2" />
+          <path d="M16 9v6" />
+          <path d="M17 20v2" />
+          <path d="M17 2v2" />
+          <path d="M2 12h2" />
+          <path d="M2 17h2" />
+          <path d="M2 7h2" />
+          <path d="M20 12h2" />
+          <path d="M20 17h2" />
+          <path d="M20 7h2" />
+          <path d="M7 20v2" />
+          <path d="M7 2v2" />
+          <path d="M8 13h4" />
+          <path d="M8 15v-4a2 2 0 0 1 4 0v4" />
+          <rect height="16" rx="2" width="16" x="4" y="4" />
+        </g>
+      </symbol>
+      <symbol id="i-pencil" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+          />
+          <path d="m15 5 4 4" />
+        </g>
+      </symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+          />
+        </g>
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 5v14" />
+          <path class="ic-nudge" d="m19 12-7 7-7-7" />
+        </g>
+      </symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 19V5" />
+          <path class="ic-nudge" d="m5 12 7-7 7 7" />
+        </g>
+      </symbol>
+      <symbol id="i-maximize" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M8 3H5a2 2 0 0 0-2 2v3" />
+          <path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+          <path d="M3 16v3a2 2 0 0 0 2 2h3" />
+          <path d="M16 21h3a2 2 0 0 0 2-2v-3" />
+        </g>
+      </symbol>
+      <symbol id="i-minimize" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M8 3v3a2 2 0 0 1-2 2H3" />
+          <path d="M21 8h-3a2 2 0 0 1-2-2V3" />
+          <path d="M3 16h3a2 2 0 0 1 2 2v3" />
+          <path d="M16 21v-3a2 2 0 0 1 2-2h3" />
+        </g>
+      </symbol>
+      <symbol id="i-zoom-in" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" x2="16.65" y1="21" y2="16.65" />
+          <line x1="11" x2="11" y1="8" y2="14" />
+          <line x1="8" x2="14" y1="11" y2="11" />
+        </g>
+      </symbol>
+      <symbol id="i-zoom-out" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" x2="16.65" y1="21" y2="16.65" />
+          <line x1="8" x2="14" y1="11" y2="11" />
+        </g>
+      </symbol>
+      <symbol id="i-rotate-ccw" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+          <path d="M3 3v5h5" />
+        </g>
+      </symbol>
+      <symbol id="i-chart-line" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+          <path d="m19 9-5 5-4-4-3 3" />
+        </g>
+      </symbol>
+      <symbol id="i-brain-cog" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m10.852 14.772-.383.923" />
+          <path d="m10.852 9.228-.383-.923" />
+          <path d="m13.148 14.772.382.924" />
+          <path d="m13.53 8.305-.382.923" />
+          <path d="m14.772 10.852.923-.383" />
+          <path d="m14.772 13.148.923.383" />
+          <path d="M17.997 5.125a4 4 0 0 1 2.526 5.77" />
+          <path d="M18 18a4 4 0 0 0 2-7.464" />
+          <path
+            d="M4.033 17.483A4 4 0 0 0 11.46 20c.184-.31.896-.31 1.076 0a4 4 0 0 0 7.43-2.517"
+          />
+          <path d="M6 18a4 4 0 0 1-2-7.464" />
+          <path d="M6.002 5.125a4 4 0 0 0-2.525 5.77" />
+          <path
+            d="M6.293 6.294a3 3 0 0 1-.287-1.098l-.004-.07a3 3 0 0 1 5.968-.543c.05.02.057.01.059 0a3 3 0 0 1 5.968.542l-.004.071a3 3 0 0 1-.287 1.098"
+          />
+          <path d="m9.228 10.852-.923-.383" />
+          <path d="m9.228 13.148-.923.383" />
+          <circle class="ic-pivot" cx="12" cy="12" r="3" />
+        </g>
+      </symbol>
+      <symbol id="i-file-json" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+          />
+          <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+          <path d="M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1" />
+          <path d="M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1" />
+        </g>
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path
+            d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+          />
+          <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+          <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+        </g>
+      </symbol>
+      <symbol id="i-list" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M3 12h.01" />
+          <path d="M3 18h.01" />
+          <path d="M3 6h.01" />
+          <path d="M8 12h13" />
+          <path d="M8 18h13" />
+          <path d="M8 6h13" />
+        </g>
+      </symbol>
+      <symbol id="i-ellipsis-vertical" viewBox="0 0 24 24">
+        <g fill="currentColor" stroke="none">
+          <circle cx="12" cy="5" r="1.4" />
+          <circle cx="12" cy="12" r="1.4" />
+          <circle cx="12" cy="19" r="1.4" />
+        </g>
+      </symbol>
+    </svg>
+
+    <div class="app-frame" id="app-frame" data-sidebar="open">
+      <header class="titlebar" id="titlebar">
+        <div class="titlebar-drag" data-drag>
+          <svg class="brand-mark titlebar-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M5 10v4M10 6v12M15 8v8M20 11v2"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+          </svg>
+          <span class="titlebar-name">Sela</span>
+          <span class="titlebar-sep">/</span>
+          <span class="titlebar-context" id="titlebar-context">Live</span>
+        </div>
+        <div class="window-controls">
+          <button class="win-btn" type="button" data-win="minimize" aria-label="Perkecil jendela">
+            <svg class="icon"><use href="#i-minus" /></svg>
+          </button>
+          <button class="win-btn" type="button" data-win="maximize" aria-label="Perbesar jendela">
+            <svg class="icon"><use href="#i-square" /></svg>
+          </button>
+          <button
+            class="win-btn win-close"
+            type="button"
+            data-win="close"
+            aria-label="Tutup jendela"
+          >
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="shell">
+        <aside class="rail" id="sidebar" aria-label="Panel navigasi">
+          <div class="rail-inner">
+            <div class="brand">
+              <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5 10v4M10 6v12M15 8v8M20 11v2"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div class="brand-copy">
+                <span class="brand-name">Sela</span>
+                <span class="brand-sub">Signal Desk</span>
+              </div>
+            </div>
+
+            <nav class="nav" aria-label="Navigasi utama" id="nav">
+              <span class="nav-group-label">Ruang kerja</span>
+              <button class="nav-item" type="button" data-view="live">
+                <svg class="icon"><use href="#i-signal" /></svg>
+                <span class="nav-label">Live</span>
+              </button>
+              <button class="nav-item" type="button" data-view="keys">
+                <svg class="icon"><use href="#i-plug" /></svg>
+                <span class="nav-label">Provider</span>
+                <span class="nav-meta mono" id="nav-key-count">0</span>
+              </button>
+              <button class="nav-item" type="button" data-view="models">
+                <svg class="icon"><use href="#i-route" /></svg>
+                <span class="nav-label">Model</span>
+              </button>
+              <button class="nav-item" type="button" data-view="metrics">
+                <svg class="icon"><use href="#i-gauge" /></svg>
+                <span class="nav-label">Metrik</span>
+              </button>
+              <button class="nav-item" type="button" data-view="data">
+                <svg class="icon"><use href="#i-database" /></svg>
+                <span class="nav-label">Data</span>
+              </button>
+              <button class="nav-item" type="button" data-view="settings">
+                <svg class="icon"><use href="#i-sliders" /></svg>
+                <span class="nav-label">Pengaturan</span>
+              </button>
+            </nav>
+
+            <div class="rail-spacer"></div>
+
+            <div class="rail-ext" id="rail-extension" data-state="checking">
+              <button
+                class="rail-ext-open"
+                type="button"
+                id="btn-ext-open"
+                aria-label="Extension Sela"
+              >
+                <span class="rail-ext-head">
+                  <span class="status-line"
+                    ><span class="rail-ext-dot"></span
+                    ><span class="rail-ext-title" id="ext-status-title">Extension Sela</span></span
+                  >
+                  <svg class="icon rail-ext-chevron"><use href="#i-chevron-right" /></svg>
+                </span>
+                <span class="rail-ext-desc" id="ext-status-desc" role="status" aria-live="polite"
+                  >Memeriksa extension di browser.</span
+                >
+              </button>
+              <div class="rail-ext-foot">
+                <span
+                  class="tag tag-muted rail-ext-tag"
+                  id="ext-status-tag"
+                  role="status"
+                  aria-live="polite"
+                  >Memeriksa…</span
+                >
+                <button class="rail-ext-btn" type="button" id="btn-check-extension">
+                  <svg class="icon"><use href="#i-refresh" /></svg><span>Periksa lagi</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="rail-status" id="rail-card">
+              <div class="rail-status-head">
+                <span class="status-line"
+                  ><span class="status-dot" id="rail-dot"></span
+                  ><span id="rail-state-title">Siaga</span></span
+                >
+                <span class="mono rail-clock" id="rail-clock">00:00:00</span>
+              </div>
+              <p class="rail-status-text" id="rail-state-text">
+                Tekan jalankan untuk membuka jembatan lokal.
+              </p>
+              <div class="rail-status-meta">
+                <span class="mono">127.0.0.1:43127</span>
+                <span class="rail-version" id="rail-version">v0.0.1</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+        <div class="rail-backdrop" id="rail-backdrop" hidden></div>
+
+        <div class="workspace">
+          <header class="topbar">
+            <div class="topbar-leading">
+              <button
+                class="icon-btn sidebar-toggle"
+                id="btn-sidebar"
+                type="button"
+                aria-label="Sembunyikan sidebar"
+                aria-controls="sidebar"
+                aria-expanded="true"
+                aria-keyshortcuts="Control+B Meta+B"
+                title="Sembunyikan sidebar"
+              >
+                <svg class="icon icon-sidebar-close"><use href="#i-panel-left-close" /></svg>
+                <svg class="icon icon-sidebar-open"><use href="#i-panel-left-open" /></svg>
+              </button>
+              <div class="topbar-title">
+                <h1 id="topbar-title">Live</h1>
+                <span class="topbar-meta" id="topbar-eyebrow">Ruang siaran</span>
+              </div>
+            </div>
+            <div class="topbar-actions">
+              <button
+                class="bridge-chip"
+                id="pill-endpoint"
+                type="button"
+                title="Salin alamat jembatan lokal"
+                aria-label="Salin alamat jembatan lokal"
+                data-copy="ws://127.0.0.1:43127/sela"
+                data-state="stopped"
+              >
+                <span class="status-dot" id="pill-dot" aria-hidden="true"></span>
+              </button>
+              <button
+                class="cmd-trigger"
+                id="btn-palette"
+                type="button"
+                aria-label="Buka daftar perintah"
+              >
+                <svg class="icon"><use href="#i-search" /></svg>
+                <span class="cmd-trigger-label">Cari perintah, model, atau pengaturan...</span>
+                <span class="keycaps cmd-keys" id="search-shortcut"
+                  ><kbd class="keycap-word">Ctrl</kbd><kbd>K</kbd></span
+                >
+              </button>
+              <button
+                class="icon-btn"
+                id="btn-theme"
+                type="button"
+                aria-label="Ganti tema"
+                title="Ganti tema"
+              >
+                <svg class="icon icon-theme-dark"><use href="#i-moon" /></svg>
+                <svg class="icon icon-theme-light"><use href="#i-sun" /></svg>
+              </button>
+            </div>
+          </header>
+
+          <main class="main" id="main">
+            <!-- ONBOARDING -->
+            <section class="view" id="view-onboarding" aria-labelledby="onboard-title">
+              <canvas class="onboard-scene" id="onboard-scene" aria-hidden="true"></canvas>
+              <div class="onboard-top">
+                <span class="onboard-step-label">Langkah 1 dari 2 · Pilih provider</span>
+                <button class="btn btn-ghost btn-sm onboard-skip" type="button" id="onboard-skip">
+                  Lewati untuk sekarang<svg class="icon"><use href="#i-arrow-right" /></svg>
+                </button>
+              </div>
+              <div class="onboard">
+                <div class="onboard-copy">
+                  <h2 class="onboard-title" id="onboard-title">
+                    Bawa bahasa yang sama ke setiap LIVE
+                  </h2>
+                  <p class="lede">
+                    Menerjemahkan suara host dan komentar LIVE (TikTok, Twitch, YouTube) secara
+                    langsung, di perangkat ini.
+                  </p>
+                  <ol class="onboard-steps">
+                    <li>
+                      <span class="step-num">1</span>
+                      <div>
+                        <strong>Pilih provider</strong>
+                        <p>Google AI Studio siap pakai, atau provider sendiri untuk AI dan STT.</p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-num">2</span>
+                      <div>
+                        <strong>Pilih model</strong>
+                        <p>
+                          Atur model Terjemahan dan Speech-to-Text, lalu rotasi otomatis bila ada
+                          beberapa kunci.
+                        </p>
+                      </div>
+                    </li>
+                    <li>
+                      <span class="step-num">3</span>
+                      <div>
+                        <strong>Buka siaran LIVE</strong>
+                        <p>Extension Sela 0.0.1 menyambung ke jembatan lokal otomatis.</p>
+                      </div>
+                    </li>
+                  </ol>
+                </div>
+                <div class="onboard-side">
+                  <div class="card onboard-card" id="onboard-pick">
+                    <div class="card-header">
+                      <div>
+                        <h3>Pilih provider</h3>
+                        <p class="card-desc">
+                          Mulai dengan Google AI Studio atau DeepSeek, atau pakai endpoint dan model
+                          Anda sendiri.
+                        </p>
+                      </div>
+                      <span class="tag tag-muted"
+                        ><svg class="icon"><use href="#i-shield" /></svg>Lokal</span
+                      >
+                    </div>
+                    <div class="card-body">
+                      <div class="onboard-providers" role="group" aria-label="Pilih provider">
+                        <button
+                          class="onboard-provider"
+                          type="button"
+                          data-onboard-pick="google"
+                          id="onboard-pick-google"
+                        >
+                          <span class="provider-avatar is-google"
+                            ><svg class="brand-logo" aria-hidden="true">
+                              <use href="#b-google" /></svg
+                          ></span>
+                          <span class="onboard-provider-copy">
+                            <strong>Google AI Studio</strong>
+                            <small>AI dan STT sudah termasuk. Cukup tempel kunci Gemini.</small>
+                          </span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                        <button
+                          class="onboard-provider"
+                          type="button"
+                          data-onboard-pick="deepseek"
+                          id="onboard-pick-deepseek"
+                        >
+                          <span class="provider-avatar is-deepseek"
+                            ><svg class="brand-logo" aria-hidden="true">
+                              <use href="#b-deepseek" /></svg
+                          ></span>
+                          <span class="onboard-provider-copy">
+                            <strong>DeepSeek</strong>
+                            <small>AI dan STT sekaligus. Cukup tempel kunci DeepSeek.</small>
+                          </span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                        <button
+                          class="onboard-provider"
+                          type="button"
+                          data-onboard-pick="custom"
+                          id="onboard-pick-custom"
+                        >
+                          <span class="provider-avatar"
+                            ><svg class="brand-logo" aria-hidden="true">
+                              <use href="#i-sliders" /></svg
+                          ></span>
+                          <span class="onboard-provider-copy">
+                            <strong>Custom</strong>
+                            <small
+                              >Provider AI dan STT terpisah: OpenAI, Anthropic, Google, DeepSeek,
+                              atau OpenAI Audio.</small
+                            >
+                          </span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <form class="card onboard-card" id="onboard-form" autocomplete="off" hidden>
+                    <div class="card-header onboard-key-head">
+                      <h3 class="onboard-provider-line">
+                        <span class="provider-avatar is-google"
+                          ><svg class="brand-logo" aria-hidden="true"><use href="#b-google" /></svg
+                        ></span>
+                        <span class="onboard-provider-name">Google AI Studio</span>
+                      </h3>
+                      <button
+                        class="btn btn-secondary btn-sm onboard-getkey"
+                        type="button"
+                        data-open-url="https://aistudio.google.com/apikey"
+                      >
+                        <svg class="icon"><use href="#i-external" /></svg>Dapatkan kunci
+                      </button>
+                      <p class="card-desc">
+                        Tempel satu atau beberapa kunci sekaligus. Sela akan merotasinya otomatis
+                        saat kuota menipis.
+                      </p>
+                    </div>
+                    <div class="card-body">
+                      <label class="field-label" for="onboard-keys">Kunci API</label>
+                      <div class="secret-wrap">
+                        <textarea
+                          id="onboard-keys"
+                          class="input secret-input"
+                          rows="3"
+                          spellcheck="false"
+                          autocomplete="off"
+                          placeholder="Tempel kunci API"
+                        ></textarea>
+                        <button
+                          class="reveal-btn"
+                          type="button"
+                          data-reveal="onboard-keys"
+                          aria-label="Tampilkan kunci"
+                        >
+                          <svg class="icon"><use href="#i-eye" /></svg>
+                        </button>
+                      </div>
+                      <div class="field-meta">
+                        <span class="key-count-hint is-empty" id="onboard-key-count"
+                          >Belum ada kunci terdeteksi</span
+                        >
+                        <span class="hint">Disimpan aman · tidak pernah ditampilkan ulang</span>
+                      </div>
+                      <p class="form-error" id="onboard-error" role="alert" hidden></p>
+                      <div class="onboard-actions">
+                        <button
+                          class="btn btn-ghost btn-sm onboard-back"
+                          type="button"
+                          data-onboard-back
+                        >
+                          <svg class="icon"><use href="#i-chevron-left" /></svg>Kembali
+                        </button>
+                        <button class="btn btn-primary" type="submit" id="onboard-submit">
+                          <span>Simpan &amp; jalankan</span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+
+                  <form
+                    class="card onboard-card"
+                    id="onboard-deepseek-form"
+                    autocomplete="off"
+                    hidden
+                  >
+                    <div class="card-header onboard-key-head">
+                      <h3 class="onboard-provider-line">
+                        <span class="provider-avatar is-deepseek"
+                          ><svg class="brand-logo" aria-hidden="true">
+                            <use href="#b-deepseek" /></svg
+                        ></span>
+                        <span class="onboard-provider-name">DeepSeek</span>
+                      </h3>
+                      <button
+                        class="btn btn-secondary btn-sm onboard-getkey"
+                        type="button"
+                        data-open-url="https://platform.deepseek.com/api_keys"
+                      >
+                        <svg class="icon"><use href="#i-external" /></svg>Dapatkan kunci
+                      </button>
+                      <p class="card-desc">
+                        Satu kunci dipakai untuk model AI (deepseek-flash) dan STT (DeepSeek ASR).
+                      </p>
+                    </div>
+                    <div class="card-body">
+                      <label class="field-label" for="onboard-deepseek-keys">Kunci API</label>
+                      <div class="secret-wrap">
+                        <textarea
+                          id="onboard-deepseek-keys"
+                          class="input secret-input"
+                          rows="3"
+                          spellcheck="false"
+                          autocomplete="off"
+                          placeholder="Tempel kunci API"
+                        ></textarea>
+                        <button
+                          class="reveal-btn"
+                          type="button"
+                          data-reveal="onboard-deepseek-keys"
+                          aria-label="Tampilkan kunci"
+                        >
+                          <svg class="icon"><use href="#i-eye" /></svg>
+                        </button>
+                      </div>
+                      <div class="field-meta">
+                        <span class="key-count-hint is-empty" id="onboard-deepseek-key-count"
+                          >Belum ada kunci terdeteksi</span
+                        >
+                        <span class="hint">Disimpan aman · tidak pernah ditampilkan ulang</span>
+                      </div>
+                      <p class="form-error" id="onboard-deepseek-error" role="alert" hidden></p>
+                      <div class="onboard-actions">
+                        <button
+                          class="btn btn-ghost btn-sm onboard-back"
+                          type="button"
+                          data-onboard-back
+                        >
+                          <svg class="icon"><use href="#i-chevron-left" /></svg>Kembali
+                        </button>
+                        <button class="btn btn-primary" type="submit" id="onboard-deepseek-submit">
+                          <span>Simpan &amp; jalankan</span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+
+                  <form
+                    class="card onboard-card onboard-custom"
+                    id="onboard-custom-form"
+                    autocomplete="off"
+                    hidden
+                  >
+                    <div class="card-header">
+                      <div>
+                        <h3>Provider AI</h3>
+                        <p class="card-desc">Untuk menerjemahkan caption dan komentar.</p>
+                      </div>
+                      <span class="tag tag-muted"
+                        ><svg class="icon"><use href="#i-languages" /></svg>AI</span
+                      >
+                    </div>
+                    <div class="card-body">
+                      <div class="field-grid">
+                        <div>
+                          <label class="field-label" for="onboard-name">Nama</label>
+                          <input
+                            id="onboard-name"
+                            class="input"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="Mis. OpenAI"
+                            maxlength="40"
+                          />
+                        </div>
+                        <div>
+                          <label class="field-label" for="onboard-prefix">ID unik</label>
+                          <input
+                            id="onboard-prefix"
+                            class="input mono"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="openai"
+                            maxlength="24"
+                          />
+                        </div>
+                      </div>
+                      <div class="field-block">
+                        <span class="field-label">Provider</span>
+                        <select
+                          id="onboard-ai-format"
+                          class="sr-only-select"
+                          tabindex="-1"
+                          aria-hidden="true"
+                        >
+                          <option value="openai">OpenAI</option>
+                          <option value="anthropic">Anthropic</option>
+                          <option value="google">Google</option>
+                          <option value="deepseek">DeepSeek</option>
+                        </select>
+                        <div
+                          class="format-picker"
+                          data-format-picker="onboard-ai-format"
+                          role="radiogroup"
+                          aria-label="Provider AI"
+                        ></div>
+                      </div>
+                      <div class="field-grid">
+                        <div>
+                          <label class="field-label" for="onboard-ai-model">Model</label>
+                          <input
+                            id="onboard-ai-model"
+                            class="input mono"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="gpt-6.2-sol"
+                          />
+                        </div>
+                        <div>
+                          <label class="field-label" for="onboard-ai-url">Base URL</label>
+                          <input
+                            id="onboard-ai-url"
+                            class="input"
+                            type="url"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="https://api.openai.com/v1"
+                          />
+                        </div>
+                      </div>
+                      <div class="field-block">
+                        <label class="field-label" for="onboard-ai-keys">Kunci AI</label>
+                        <div class="secret-wrap">
+                          <textarea
+                            id="onboard-ai-keys"
+                            class="input secret-input"
+                            rows="1"
+                            spellcheck="false"
+                            autocomplete="off"
+                            placeholder="Tempel kunci API"
+                          ></textarea>
+                          <button
+                            class="reveal-btn"
+                            type="button"
+                            data-reveal="onboard-ai-keys"
+                            aria-label="Tampilkan kunci"
+                          >
+                            <svg class="icon"><use href="#i-eye" /></svg>
+                          </button>
+                        </div>
+                      </div>
+                      <p class="form-error" id="onboard-custom-error" role="alert" hidden></p>
+                      <div class="onboard-actions">
+                        <button
+                          class="btn btn-ghost btn-sm onboard-back"
+                          type="button"
+                          data-onboard-back
+                        >
+                          <svg class="icon"><use href="#i-chevron-left" /></svg>Kembali
+                        </button>
+                        <button class="btn btn-primary" type="submit" id="onboard-custom-submit">
+                          <span>Lanjut ke STT</span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+
+                  <form
+                    class="card onboard-card onboard-custom"
+                    id="onboard-stt-form"
+                    autocomplete="off"
+                    hidden
+                  >
+                    <div class="card-header">
+                      <div>
+                        <h3>Provider STT</h3>
+                        <p class="card-desc">Untuk mengubah suara host menjadi teks.</p>
+                      </div>
+                      <span class="tag tag-muted"
+                        ><svg class="icon"><use href="#i-wave" /></svg>STT</span
+                      >
+                    </div>
+                    <div class="card-body">
+                      <div class="field-grid">
+                        <div>
+                          <label class="field-label" for="onboard-stt-name">Nama</label>
+                          <input
+                            id="onboard-stt-name"
+                            class="input"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="Mis. OpenAI Audio"
+                            maxlength="40"
+                          />
+                        </div>
+                        <div>
+                          <label class="field-label" for="onboard-stt-prefix">ID unik</label>
+                          <input
+                            id="onboard-stt-prefix"
+                            class="input mono"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="openai"
+                            maxlength="24"
+                          />
+                        </div>
+                      </div>
+                      <div class="field-block">
+                        <span class="field-label">Provider</span>
+                        <select
+                          id="onboard-stt-format"
+                          class="sr-only-select"
+                          tabindex="-1"
+                          aria-hidden="true"
+                        >
+                          <option value="openai">OpenAI Audio</option>
+                          <option value="google">Google Live</option>
+                          <option value="deepseek">DeepSeek ASR</option>
+                          <option value="deepgram">Deepgram</option>
+                        </select>
+                        <div
+                          class="format-picker"
+                          data-format-picker="onboard-stt-format"
+                          role="radiogroup"
+                          aria-label="Provider STT"
+                        ></div>
+                      </div>
+                      <div class="field-grid">
+                        <div>
+                          <label class="field-label" for="onboard-stt-model">Model</label>
+                          <input
+                            id="onboard-stt-model"
+                            class="input mono"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="gpt-transcribe"
+                          />
+                        </div>
+                        <div>
+                          <label class="field-label" for="onboard-stt-url">Base URL</label>
+                          <input
+                            id="onboard-stt-url"
+                            class="input"
+                            type="url"
+                            autocomplete="off"
+                            spellcheck="false"
+                            placeholder="https://api.openai.com/v1"
+                          />
+                        </div>
+                      </div>
+                      <div class="field-block">
+                        <label class="field-label" for="onboard-stt-keys">Kunci STT</label>
+                        <div class="secret-wrap">
+                          <textarea
+                            id="onboard-stt-keys"
+                            class="input secret-input"
+                            rows="1"
+                            spellcheck="false"
+                            autocomplete="off"
+                            placeholder="Kosongkan untuk memakai kunci AI"
+                          ></textarea>
+                          <button
+                            class="reveal-btn"
+                            type="button"
+                            data-reveal="onboard-stt-keys"
+                            aria-label="Tampilkan kunci"
+                          >
+                            <svg class="icon"><use href="#i-eye" /></svg>
+                          </button>
+                        </div>
+                      </div>
+                      <p class="form-error" id="onboard-stt-error" role="alert" hidden></p>
+                      <div class="onboard-actions">
+                        <button
+                          class="btn btn-ghost btn-sm onboard-back"
+                          type="button"
+                          data-onboard-back-ai
+                        >
+                          <svg class="icon"><use href="#i-chevron-left" /></svg>Kembali
+                        </button>
+                        <button
+                          class="btn btn-ghost btn-sm onboard-skip-stt"
+                          type="button"
+                          id="onboard-skip-stt"
+                        >
+                          Lewati STT
+                        </button>
+                        <button class="btn btn-primary" type="submit" id="onboard-stt-submit">
+                          <span>Simpan &amp; jalankan</span>
+                          <svg class="icon"><use href="#i-arrow-right" /></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                  <p class="onboard-note"><span>© 2026 Sela</span></p>
+                </div>
+              </div>
+            </section>
+
+            <!-- LIVE -->
+            <section class="view" id="view-live" aria-labelledby="hero-title">
+              <div class="live-stack">
+                <section class="card session-card" id="hero" aria-labelledby="hero-title">
+                  <div class="session-main">
+                    <div class="session-status-row">
+                      <span class="status-line">
+                        <span class="status-label" id="hero-plate-word">Siaga</span>
+                        <span class="status-text" id="hero-kicker-text">Siap dimulai</span>
+                      </span>
+                      <span
+                        class="mono session-time"
+                        id="hero-timer"
+                        role="timer"
+                        aria-label="Durasi sesi"
+                        >00:00:00</span
+                      >
+                      <span
+                        class="route-strip mono"
+                        id="hero-route"
+                        role="group"
+                        aria-label="Rute bahasa"
+                        ><span class="route-code"
+                          ><span>--</span
+                          ><svg class="icon route-arrow" aria-hidden="true">
+                            <use href="#i-arrow-right" /></svg
+                          ><span>--</span></span
+                        ></span
+                      >
+                    </div>
+                    <h2 class="session-title" id="hero-title" aria-live="polite">
+                      Siap membawa suara host ke penonton.
+                    </h2>
+                    <p class="session-sub" id="hero-sub">
+                      Jalankan penghubung, lalu buka siaran LIVE dengan extension Sela aktif.
+                    </p>
+                    <div class="session-actions">
+                      <button class="btn btn-primary" id="btn-toggle" type="button">
+                        <svg class="icon" id="btn-toggle-icon"><use href="#i-play" /></svg>
+                        <span id="btn-toggle-label">Jalankan penghubung</span>
+                      </button>
+                      <div class="menu-host live-open">
+                        <button
+                          class="btn btn-secondary"
+                          type="button"
+                          id="live-open"
+                          aria-haspopup="menu"
+                          aria-expanded="false"
+                        >
+                          <span>Buka LIVE</span
+                          ><svg class="icon menu-caret"><use href="#i-chevron-down" /></svg>
+                        </button>
+                        <div
+                          class="menu-pop"
+                          id="live-open-menu"
+                          role="menu"
+                          aria-labelledby="live-open"
+                          hidden
+                        >
+                          <button
+                            class="menu-item"
+                            type="button"
+                            role="menuitem"
+                            data-open-url="https://www.tiktok.com/live"
+                          >
+                            <span class="provider-avatar is-sm is-tiktok"
+                              ><svg class="brand-logo" aria-hidden="true">
+                                <use href="#b-tiktok" /></svg
+                            ></span>
+                            <span>TikTok</span>
+                          </button>
+                          <button
+                            class="menu-item"
+                            type="button"
+                            role="menuitem"
+                            data-open-url="https://www.youtube.com/live"
+                          >
+                            <span class="provider-avatar is-sm is-youtube"
+                              ><svg class="brand-logo" aria-hidden="true">
+                                <use href="#b-youtube" /></svg
+                            ></span>
+                            <span>YouTube</span>
+                          </button>
+                          <button
+                            class="menu-item"
+                            type="button"
+                            role="menuitem"
+                            data-open-url="https://www.twitch.tv/directory"
+                          >
+                            <span class="provider-avatar is-sm is-twitch"
+                              ><svg class="brand-logo" aria-hidden="true">
+                                <use href="#b-twitch" /></svg
+                            ></span>
+                            <span>Twitch</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <aside class="session-monitor" aria-label="Monitor audio host">
+                    <div class="monitor-head">
+                      <span class="monitor-title">Audio host</span>
+                      <span
+                        class="keycaps"
+                        id="toggle-shortcut"
+                        title="Pintasan global menjalankan atau menghentikan penghubung"
+                      ></span>
+                    </div>
+                    <div class="level-meter" id="level-meter" aria-hidden="true">
+                      <div class="level-bars" id="level-bars">
+                        <span></span><span></span><span></span><span></span><span></span
+                        ><span></span><span></span><span></span> <span></span><span></span
+                        ><span></span><span></span><span></span><span></span><span></span
+                        ><span></span>
+                      </div>
+                    </div>
+                    <p class="monitor-note">Level audio dari sesi aktif</p>
+                  </aside>
+                </section>
+
+                <section class="stats-grid" id="telemetry-ribbon" aria-label="Telemetri sesi">
+                  <article class="card stat-card">
+                    <span class="stat-label">Latensi p50</span>
+                    <span class="stat-value"
+                      ><strong id="stat-latency">0</strong><small>ms</small></span
+                    >
+                    <span class="stat-note">Jeda rata-rata terjemahan</span>
+                  </article>
+                  <article class="card stat-card">
+                    <span class="stat-label">Antrean</span>
+                    <span class="stat-value"
+                      ><strong id="stat-queued">0</strong><small>item</small></span
+                    >
+                    <span class="stat-note" id="stat-queued-note">Tidak ada antrean</span>
+                  </article>
+                  <article class="card stat-card">
+                    <span class="stat-label">Batch</span>
+                    <span class="stat-value"><strong id="stat-requests">0</strong></span>
+                    <span class="stat-note" id="stat-requests-note">0 terlambat</span>
+                  </article>
+                  <article class="card stat-card">
+                    <span class="stat-label">Kunci siap</span>
+                    <span class="stat-value"
+                      ><strong id="stat-keys-ready">0</strong
+                      ><small id="stat-keys-total">/ 0</small></span
+                    >
+                    <span class="stat-note" id="stat-keys-note">Tambahkan kunci untuk memulai</span>
+                  </article>
+                </section>
+
+                <div class="live-status-slot" aria-live="polite">
+                  <div class="live-banner" id="live-banner" hidden>
+                    <svg class="icon"><use href="#i-alert" /></svg>
+                    <span id="live-banner-text"></span>
+                    <button
+                      class="banner-dismiss"
+                      type="button"
+                      id="live-banner-dismiss"
+                      aria-label="Tutup peringatan"
+                    >
+                      <svg class="icon"><use href="#i-x" /></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="live-grid">
+                  <article
+                    class="card caption-card"
+                    id="caption-card"
+                    aria-labelledby="caption-heading"
+                  >
+                    <header class="card-header caption-head">
+                      <h3 class="sr-only" id="caption-heading">Caption host</h3>
+                      <div class="caption-meta">
+                        <span class="mono" id="caption-route-code"
+                          ><span class="route-code"
+                            ><span>--</span
+                            ><svg class="icon route-arrow" aria-hidden="true">
+                              <use href="#i-arrow-right" /></svg
+                            ><span>--</span></span
+                          ></span
+                        >
+                        <span class="dot-sep" aria-hidden="true"></span>
+                        <span class="caption-seg" id="caption-segment"
+                          ><span id="caption-segment-label">Segmen</span
+                          ><span class="count-text mono" id="caption-segment-count">0</span></span
+                        >
+                      </div>
+                      <div class="caption-actions">
+                        <span class="tag" id="caption-state" aria-live="polite">Menunggu</span>
+                        <button
+                          class="btn btn-ghost btn-sm sheet-copy"
+                          id="btn-copy-caption"
+                          type="button"
+                          aria-label="Salin caption"
+                          disabled
+                        >
+                          <svg class="icon"><use href="#i-copy" /></svg><span>Salin</span>
+                        </button>
+                      </div>
+                    </header>
+                    <div class="card-body caption-body">
+                      <div class="empty-state caption-empty" id="caption-empty">
+                        <span class="icon-box"
+                          ><svg class="icon"><use href="#i-volume" /></svg
+                        ></span>
+                        <p class="empty-title" id="caption-empty-title">
+                          Belum ada suara yang ditangkap.
+                        </p>
+                        <p class="empty-text" id="caption-empty-text">
+                          Tekan Jalankan penghubung di kartu atas untuk mulai menangkap suara host
+                          dan komentar LIVE.
+                        </p>
+                      </div>
+                      <div class="caption-live" id="caption-live" hidden>
+                        <div class="caption-original-wrap">
+                          <p class="caption-original" id="caption-original"></p>
+                          <p class="caption-interim" id="caption-interim" hidden></p>
+                        </div>
+                        <div class="translation-block">
+                          <div class="translation-meta">
+                            <span class="translation-label"
+                              ><svg class="icon"><use href="#i-languages" /></svg>Terjemahan</span
+                            >
+                            <span class="reason-chip" id="caption-reason" hidden></span>
+                          </div>
+                          <p
+                            class="caption-translated"
+                            id="caption-translated"
+                            aria-live="polite"
+                          ></p>
+                          <div class="pending-line" id="caption-pending" hidden>
+                            <span class="pending-dots" aria-hidden="true"
+                              ><i></i><i></i><i></i
+                            ></span>
+                            <span>Menyusun terjemahan…</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="card chat-card" id="chat-card" aria-labelledby="chat-heading">
+                    <header class="card-header">
+                      <div class="card-title-row">
+                        <h3 id="chat-heading">Komentar penonton</h3>
+                        <span class="count-text mono" id="chat-count">0</span>
+                      </div>
+                      <span class="card-meta">Langsung</span>
+                    </header>
+                    <div class="chat-stream-wrap">
+                      <div class="chat-stream" id="chat-stream">
+                        <div class="empty-state chat-empty" id="chat-empty">
+                          <span class="icon-box"
+                            ><svg class="icon"><use href="#i-message" /></svg
+                          ></span>
+                          <p class="empty-title" id="chat-empty-title">
+                            Ruang komentar masih tenang.
+                          </p>
+                          <p class="empty-text" id="chat-empty-text">
+                            Komentar yang diterjemahkan muncul di sini tanpa perlu refresh.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <article class="card activity-card" aria-labelledby="activity-heading">
+                  <header class="card-header">
+                    <div>
+                      <h3 id="activity-heading">Aktivitas 60 detik</h3>
+                      <p class="card-desc">Level audio dan terjemahan dari sesi ini</p>
+                    </div>
+                    <div class="trace-legend">
+                      <span class="tag tag-muted"><i class="legend-audio"></i>Speech-to-Text</span>
+                      <span class="tag tag-muted"><i class="legend-tick"></i>Terjemahan</span>
+                    </div>
+                  </header>
+                  <div class="trace-body">
+                    <canvas
+                      class="signal-trace"
+                      id="signal-trace"
+                      width="960"
+                      height="64"
+                      role="img"
+                      aria-label="Trace 60 detik: belum ada aktivitas terjemahan"
+                    ></canvas>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <!-- PROVIDERS -->
+            <section class="view" id="view-keys" aria-labelledby="keys-title">
+              <div class="view-head">
+                <div>
+                  <h2 class="view-title" id="keys-title">Provider</h2>
+                  <p class="view-lede">
+                    Provider terpisah untuk AI (terjemahan) dan STT. Model yang dipakai diatur di
+                    halaman Model.
+                  </p>
+                </div>
+              </div>
+              <div class="provider-group" id="providers-ai-group">
+                <div class="provider-group-head">
+                  <div class="provider-group-title">
+                    <span class="icon-box"
+                      ><svg class="icon"><use href="#i-languages" /></svg
+                    ></span>
+                    <div>
+                      <h3>Provider AI</h3>
+                      <p class="card-desc">Untuk menerjemahkan caption dan komentar</p>
+                    </div>
+                  </div>
+                  <button
+                    class="btn btn-secondary btn-sm"
+                    type="button"
+                    data-add-provider-role="ai"
+                  >
+                    <svg class="icon"><use href="#i-plus" /></svg>Tambah provider AI
+                  </button>
+                </div>
+                <div class="keys-grid" id="providers-ai-grid"></div>
+              </div>
+              <div class="provider-group" id="providers-stt-group">
+                <div class="provider-group-head">
+                  <div class="provider-group-title">
+                    <span class="icon-box"
+                      ><svg class="icon"><use href="#i-wave" /></svg
+                    ></span>
+                    <div>
+                      <h3>Provider STT</h3>
+                      <p class="card-desc">Untuk mengubah suara host menjadi teks</p>
+                    </div>
+                  </div>
+                  <button
+                    class="btn btn-secondary btn-sm"
+                    type="button"
+                    data-add-provider-role="stt"
+                  >
+                    <svg class="icon"><use href="#i-plus" /></svg>Tambah provider STT
+                  </button>
+                </div>
+                <div class="keys-grid" id="providers-stt-grid"></div>
+              </div>
+              <div class="card safety-card">
+                <div class="safety-head">
+                  <span class="icon-box"
+                    ><svg class="icon"><use href="#i-shield" /></svg
+                  ></span>
+                  <div>
+                    <h3>Disimpan aman di perangkat Anda</h3>
+                    <p>Kunci tidak pernah ditampilkan lengkap setelah disimpan.</p>
+                  </div>
+                </div>
+                <ul class="safety-facts">
+                  <li>
+                    <svg class="icon"><use href="#i-check" /></svg
+                    ><span
+                      >Kunci disimpan di keychain sistem operasi; bila keychain tidak tersedia (mis.
+                      Linux headless), fallback ke berkas lokal berizin 0600 (folder konfigurasi
+                      0700). Tidak pernah ditulis ke providers.json atau history.db</span
+                    >
+                  </li>
+                  <li>
+                    <svg class="icon"><use href="#i-check" /></svg
+                    ><span
+                      >Hanya dikirim ke endpoint yang Anda isi sendiri &amp; kunci dari environment
+                      tidak ditulis ke disk</span
+                    >
+                  </li>
+                  <li>
+                    <svg class="icon"><use href="#i-check" /></svg
+                    ><span
+                      >AI mendukung OpenAI, Anthropic, Google, DeepSeek &amp; STT mendukung Google
+                      Live, OpenAI Audio, DeepSeek ASR, Deepgram</span
+                    >
+                  </li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- METRICS -->
+            <section class="view" id="view-metrics" aria-labelledby="metrics-title">
+              <div class="view-head">
+                <div>
+                  <h2 class="view-title" id="metrics-title">Metrik</h2>
+                  <p class="view-lede">Model yang dipanggil, token, dan latensi.</p>
+                </div>
+                <div class="data-actions">
+                  <button
+                    class="icon-btn"
+                    type="button"
+                    id="metrics-refresh"
+                    aria-label="Muat ulang"
+                    title="Muat ulang"
+                  >
+                    <svg class="icon"><use href="#i-refresh" /></svg>
+                  </button>
+                </div>
+              </div>
+
+              <section class="stats-grid metrics-kpis" aria-label="Ringkasan metrik">
+                <article class="card stat-card">
+                  <span class="stat-label">Panggilan</span>
+                  <span class="stat-value"><strong id="metric-calls">0</strong></span>
+                  <span class="stat-note" id="metric-calls-note">0 gagal</span>
+                </article>
+                <article class="card stat-card">
+                  <span class="stat-label">Token masuk</span>
+                  <span class="stat-value"><strong id="metric-in">0</strong></span>
+                  <span class="stat-note">Prompt terkirim</span>
+                </article>
+                <article class="card stat-card">
+                  <span class="stat-label">Token keluar</span>
+                  <span class="stat-value"><strong id="metric-out">0</strong></span>
+                  <span class="stat-note">Hasil model</span>
+                </article>
+                <article class="card stat-card">
+                  <span class="stat-label">Speech-to-Text</span>
+                  <span class="stat-value"
+                    ><strong id="metric-stt">0</strong><small id="metric-stt-unit">dtk</small></span
+                  >
+                  <span class="stat-note" id="metric-stt-note">0 panggilan · 0 gagal</span>
+                </article>
+              </section>
+
+              <article
+                class="card latency-card"
+                id="latency-percentiles"
+                aria-labelledby="latency-title"
+              >
+                <header class="latency-head">
+                  <div>
+                    <h3 id="latency-title">Distribusi latensi</h3>
+                    <p class="card-desc">Persentil dari seluruh panggilan yang cocok filter.</p>
+                  </div>
+                  <button
+                    class="icon-btn latency-expand"
+                    type="button"
+                    id="latency-expand"
+                    aria-label="Perbesar distribusi latensi"
+                    title="Tampilan penuh"
+                  >
+                    <svg class="icon"><use href="#i-maximize" /></svg>
+                  </button>
+                </header>
+                <div class="latency-body">
+                  <div class="latency-strip-viewport" id="latency-strip-viewport">
+                    <ol class="latency-strip" role="list">
+                      <li class="latency-cell" data-p="50">
+                        <span class="latency-p">P50</span
+                        ><span class="latency-v"
+                          ><strong id="lat-p50">—</strong><small>ms</small></span
+                        ><span class="latency-bar" aria-hidden="true"><i></i></span>
+                      </li>
+                      <li class="latency-cell" data-p="75">
+                        <span class="latency-p">P75</span
+                        ><span class="latency-v"
+                          ><strong id="lat-p75">—</strong><small>ms</small></span
+                        ><span class="latency-bar" aria-hidden="true"><i></i></span>
+                      </li>
+                      <li class="latency-cell" data-p="90">
+                        <span class="latency-p">P90</span
+                        ><span class="latency-v"
+                          ><strong id="lat-p90">—</strong><small>ms</small></span
+                        ><span class="latency-bar" aria-hidden="true"><i></i></span>
+                      </li>
+                      <li class="latency-cell" data-p="95">
+                        <span class="latency-p">P95</span
+                        ><span class="latency-v"
+                          ><strong id="lat-p95">—</strong><small>ms</small></span
+                        ><span class="latency-bar" aria-hidden="true"><i></i></span>
+                      </li>
+                      <li class="latency-cell" data-p="99">
+                        <span class="latency-p">P99</span
+                        ><span class="latency-v"
+                          ><strong id="lat-p99">—</strong><small>ms</small></span
+                        ><span class="latency-bar" aria-hidden="true"><i></i></span>
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card router-card" id="router-card" aria-labelledby="router-title">
+                <header class="card-header">
+                  <div>
+                    <h3 id="router-title">Gateway</h3>
+                    <p class="card-desc">Tiap titik adalah panggilan yang baru selesai.</p>
+                  </div>
+                  <div class="router-head-actions">
+                    <div class="router-legend">
+                      <span><i class="router-dot is-translate"></i>Terjemahan</span>
+                      <span><i class="router-dot is-compose"></i>Compose</span>
+                      <span><i class="router-dot is-stt"></i>Speech-to-Text</span>
+                    </div>
+                    <button
+                      class="icon-btn router-expand"
+                      type="button"
+                      id="router-expand"
+                      aria-label="Perbesar router"
+                      title="Perbesar router"
+                    >
+                      <svg class="icon"><use href="#i-maximize" /></svg>
+                    </button>
+                  </div>
+                </header>
+                <div class="router-body">
+                  <div class="router-stage" id="router-stage">
+                    <div class="router-graphic" role="img" aria-label="Alur gateway ke model aktif">
+                      <canvas class="gateway-scene" id="gateway-scene" aria-hidden="true"></canvas>
+                      <svg
+                        class="router-svg"
+                        id="router-svg"
+                        viewBox="0 0 720 260"
+                        preserveAspectRatio="xMidYMid meet"
+                        aria-hidden="true"
+                      >
+                        <g class="router-links" id="router-links"></g>
+                        <g class="router-pulses" id="router-pulses"></g>
+                      </svg>
+                      <div class="router-nodes" id="router-nodes"></div>
+                    </div>
+                    <div
+                      class="zoom-dock"
+                      role="group"
+                      aria-label="Zoom gateway"
+                      data-zoom-target="router"
+                    >
+                      <button
+                        class="zoom-btn"
+                        type="button"
+                        data-zoom-step="out"
+                        aria-label="Perkecil"
+                        title="Perkecil"
+                      >
+                        <svg class="icon"><use href="#i-zoom-out" /></svg>
+                      </button>
+                      <span class="zoom-value" aria-live="polite">100%</span>
+                      <button
+                        class="zoom-btn"
+                        type="button"
+                        data-zoom-step="in"
+                        aria-label="Perbesar"
+                        title="Perbesar"
+                      >
+                        <svg class="icon"><use href="#i-zoom-in" /></svg>
+                      </button>
+                      <button
+                        class="zoom-btn zoom-reset"
+                        type="button"
+                        data-zoom-step="reset"
+                        aria-label="Reset zoom"
+                        title="Reset zoom"
+                        disabled
+                      >
+                        <svg class="icon"><use href="#i-rotate-ccw" /></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <section class="card data-card metrics-card" aria-label="Tabel metrik">
+                <div class="data-toolbar">
+                  <div class="data-search">
+                    <svg class="icon"><use href="#i-search" /></svg>
+                    <input
+                      class="input"
+                      id="metrics-search"
+                      type="search"
+                      autocomplete="off"
+                      spellcheck="false"
+                      aria-label="Cari metrik"
+                      placeholder="Cari model, provider, atau kunci…"
+                    />
+                  </div>
+                  <div class="select-wrap data-filter-wrap">
+                    <select
+                      class="input select-chevron data-select"
+                      id="metrics-role"
+                      aria-label="Filter peran"
+                    >
+                      <option value="all">Semua peran</option>
+                      <option value="translate">Terjemahan</option>
+                      <option value="compose">Compose</option>
+                      <option value="stt">Speech-to-Text</option>
+                    </select>
+                    <svg class="icon select-chevron-icon"><use href="#i-chevron-down" /></svg>
+                  </div>
+                  <div class="select-wrap data-filter-wrap">
+                    <select
+                      class="input select-chevron data-select"
+                      id="metrics-status"
+                      aria-label="Filter status"
+                    >
+                      <option value="all">Semua status</option>
+                      <option value="ok">Sukses</option>
+                      <option value="error">Gagal</option>
+                    </select>
+                    <svg class="icon select-chevron-icon"><use href="#i-chevron-down" /></svg>
+                  </div>
+                </div>
+                <div class="data-table-wrap">
+                  <table class="data-table metrics-table" id="metrics-table">
+                    <thead>
+                      <tr>
+                        <th scope="col">Waktu</th>
+                        <th scope="col">Model</th>
+                        <th scope="col">Peran</th>
+                        <th scope="col">Token masuk</th>
+                        <th scope="col">Token keluar</th>
+                        <th scope="col">Audio</th>
+                        <th scope="col">Latensi</th>
+                        <th scope="col">Status</th>
+                      </tr>
+                    </thead>
+                    <tbody id="metrics-body"></tbody>
+                  </table>
+                </div>
+                <div class="empty-state data-empty" id="metrics-empty" hidden>
+                  <span class="icon-box"
+                    ><svg class="icon"><use href="#i-gauge" /></svg
+                  ></span>
+                  <p class="empty-title" id="metrics-empty-title"></p>
+                  <p class="empty-text" id="metrics-empty-text"></p>
+                </div>
+                <div class="data-foot">
+                  <span class="data-summary" id="metrics-summary"></span>
+                  <div class="data-pager">
+                    <span class="data-page-label" id="metrics-page-label"></span>
+                    <div class="data-page-btns">
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-metrics-nav="first"
+                        aria-label="Halaman pertama"
+                        title="Halaman pertama"
+                      >
+                        <svg class="icon"><use href="#i-chevrons-left" /></svg>
+                      </button>
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-metrics-nav="prev"
+                        aria-label="Halaman sebelumnya"
+                        title="Halaman sebelumnya"
+                      >
+                        <svg class="icon"><use href="#i-chevron-left" /></svg>
+                      </button>
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-metrics-nav="next"
+                        aria-label="Halaman berikutnya"
+                        title="Halaman berikutnya"
+                      >
+                        <svg class="icon"><use href="#i-chevron-right" /></svg>
+                      </button>
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-metrics-nav="last"
+                        aria-label="Halaman terakhir"
+                        title="Halaman terakhir"
+                      >
+                        <svg class="icon"><use href="#i-chevrons-right" /></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </section>
+
+            <!-- MODELS -->
+            <section class="view" id="view-models" aria-labelledby="models-title">
+              <div class="view-head">
+                <div>
+                  <h2 class="view-title" id="models-title">Model</h2>
+                  <p class="view-lede">
+                    Pilih model mana yang dipakai untuk terjemahan dan mana untuk Speech-to-Text.
+                    Urutan aktif = urutan rotasi saat ada kegagalan atau banyak kunci.
+                  </p>
+                </div>
+              </div>
+              <section class="card model-panel" aria-labelledby="models-title">
+                <header class="card-header models-tabs-head">
+                  <div class="models-tabs" role="tablist" aria-label="Jenis model">
+                    <button
+                      class="models-tab is-active"
+                      type="button"
+                      role="tab"
+                      id="models-tab-ai"
+                      aria-selected="true"
+                      aria-controls="models-ai-panel"
+                      data-models-tab="ai"
+                    >
+                      <svg class="icon"><use href="#i-languages" /></svg>Terjemahan
+                    </button>
+                    <button
+                      class="models-tab"
+                      type="button"
+                      role="tab"
+                      id="models-tab-stt"
+                      aria-selected="false"
+                      aria-controls="models-stt-panel"
+                      data-models-tab="stt"
+                      tabindex="-1"
+                    >
+                      <svg class="icon"><use href="#i-wave" /></svg>Speech-to-Text
+                    </button>
+                  </div>
+                  <button
+                    class="btn btn-secondary btn-sm"
+                    type="button"
+                    id="models-add-provider"
+                    data-add-provider-role="ai"
+                  >
+                    <svg class="icon"><use href="#i-plus" /></svg
+                    ><span id="models-add-label">Tambah provider AI</span>
+                  </button>
+                </header>
+                <div
+                  class="model-panel-body"
+                  role="tabpanel"
+                  id="models-ai-panel"
+                  aria-labelledby="models-tab-ai"
+                >
+                  <p class="card-desc models-tab-desc">Caption host dan komentar</p>
+                  <div class="model-rotation-label">Rotasi aktif · atas = prioritas utama</div>
+                  <ol
+                    class="model-rotation"
+                    id="models-ai-active"
+                    aria-label="Rotasi model AI"
+                  ></ol>
+                  <div class="model-panel-sub">Tersedia dari provider</div>
+                  <ul
+                    class="model-available"
+                    id="models-ai-available"
+                    aria-label="Model AI tersedia"
+                  ></ul>
+                </div>
+                <div
+                  class="model-panel-body"
+                  role="tabpanel"
+                  id="models-stt-panel"
+                  aria-labelledby="models-tab-stt"
+                  hidden
+                >
+                  <p class="card-desc models-tab-desc">Suara host menjadi teks</p>
+                  <div class="model-rotation-label">Rotasi aktif · atas = prioritas utama</div>
+                  <ol
+                    class="model-rotation"
+                    id="models-stt-active"
+                    aria-label="Rotasi model Speech-to-Text"
+                  ></ol>
+                  <div class="model-panel-sub">Tersedia dari provider</div>
+                  <ul
+                    class="model-available"
+                    id="models-stt-available"
+                    aria-label="Model Speech-to-Text tersedia"
+                  ></ul>
+                </div>
+              </section>
+            </section>
+
+            <!-- DATA -->
+            <section class="view" id="view-data" aria-labelledby="data-title">
+              <div class="view-head">
+                <div>
+                  <h2 class="view-title" id="data-title">Data</h2>
+                  <p class="view-lede">
+                    Riwayat terjemahan, komentar, draft, dan penggunaan kunci tersimpan lokal di
+                    perangkat ini. Kunci lengkap tidak pernah disimpan.
+                  </p>
+                </div>
+                <div class="data-actions">
+                  <button
+                    class="icon-btn"
+                    type="button"
+                    id="data-refresh"
+                    aria-label="Muat ulang"
+                    title="Muat ulang"
+                  >
+                    <svg class="icon"><use href="#i-refresh" /></svg>
+                  </button>
+                </div>
+              </div>
+
+              <section class="card data-card" aria-label="Tabel data">
+                <div class="data-toolbar">
+                  <div class="data-search">
+                    <svg class="icon"><use href="#i-search" /></svg>
+                    <input
+                      class="input"
+                      id="data-search"
+                      type="search"
+                      autocomplete="off"
+                      spellcheck="false"
+                      aria-label="Cari data"
+                    />
+                  </div>
+                  <div class="select-wrap data-filter-wrap">
+                    <select
+                      class="input select-chevron data-select"
+                      id="data-source"
+                      aria-label="Sumber data"
+                    >
+                      <option value="history">Riwayat</option>
+                      <option value="usage">Penggunaan kunci</option>
+                    </select>
+                    <svg class="icon select-chevron-icon"><use href="#i-chevron-down" /></svg>
+                  </div>
+                  <div class="select-wrap data-filter-wrap">
+                    <select
+                      class="input select-chevron data-select"
+                      id="data-filter"
+                      aria-label="Filter data"
+                    >
+                      <option value="all">Semua jenis</option>
+                      <option value="host">Host</option>
+                      <option value="comment">Komentar</option>
+                      <option value="draft">Draft</option>
+                    </select>
+                    <svg class="icon select-chevron-icon"><use href="#i-chevron-down" /></svg>
+                  </div>
+                  <div class="menu-host data-export">
+                    <button
+                      class="btn btn-secondary btn-sm"
+                      type="button"
+                      id="data-export"
+                      aria-haspopup="menu"
+                      aria-expanded="false"
+                    >
+                      <svg class="icon"><use href="#i-download" /></svg><span>Export</span
+                      ><svg class="icon menu-caret"><use href="#i-chevron-down" /></svg>
+                    </button>
+                    <div
+                      class="menu-pop"
+                      id="data-export-menu"
+                      role="menu"
+                      aria-labelledby="data-export"
+                      hidden
+                    >
+                      <button class="menu-item" type="button" role="menuitem" data-export="csv">
+                        <svg class="icon"><use href="#i-file-spreadsheet" /></svg
+                        ><span>Export CSV</span><span class="menu-item-sub">.csv</span>
+                      </button>
+                      <button class="menu-item" type="button" role="menuitem" data-export="json">
+                        <svg class="icon"><use href="#i-file-json" /></svg><span>Export JSON</span
+                        ><span class="menu-item-sub">.json</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <div class="data-table-wrap">
+                  <table class="data-table" id="data-table">
+                    <thead id="data-head"></thead>
+                    <tbody id="data-body"></tbody>
+                  </table>
+                </div>
+                <div class="empty-state data-empty" id="data-empty" hidden>
+                  <span class="icon-box"
+                    ><svg class="icon" id="data-empty-icon"><use href="#i-history" /></svg
+                  ></span>
+                  <p class="empty-title" id="data-empty-title"></p>
+                  <p class="empty-text" id="data-empty-text"></p>
+                </div>
+                <div class="data-foot">
+                  <span class="data-summary" id="data-summary"></span>
+                  <div class="data-pager">
+                    <span class="data-size-label" id="data-size-label">Baris per halaman</span>
+                    <div class="select-wrap">
+                      <select
+                        class="input select-chevron data-select data-select-sm"
+                        id="data-page-size"
+                        aria-labelledby="data-size-label"
+                      >
+                        <option value="10">10</option>
+                        <option value="25">25</option>
+                        <option value="50">50</option>
+                      </select>
+                      <svg class="icon select-chevron-icon"><use href="#i-chevron-down" /></svg>
+                    </div>
+                    <span class="data-page-label" id="data-page-label"></span>
+                    <div class="data-page-btns">
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-page-nav="first"
+                        aria-label="Halaman pertama"
+                        title="Halaman pertama"
+                      >
+                        <svg class="icon"><use href="#i-chevrons-left" /></svg>
+                      </button>
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-page-nav="prev"
+                        aria-label="Halaman sebelumnya"
+                        title="Halaman sebelumnya"
+                      >
+                        <svg class="icon"><use href="#i-chevron-left" /></svg>
+                      </button>
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-page-nav="next"
+                        aria-label="Halaman berikutnya"
+                        title="Halaman berikutnya"
+                      >
+                        <svg class="icon"><use href="#i-chevron-right" /></svg>
+                      </button>
+                      <button
+                        class="icon-btn data-page-btn"
+                        type="button"
+                        data-page-nav="last"
+                        aria-label="Halaman terakhir"
+                        title="Halaman terakhir"
+                      >
+                        <svg class="icon"><use href="#i-chevrons-right" /></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </section>
+
+            <!-- SETTINGS -->
+            <section class="view" id="view-settings" aria-labelledby="settings-title">
+              <div class="view-head">
+                <div>
+                  <h2 class="view-title" id="settings-title">Pengaturan</h2>
+                  <p class="view-lede">
+                    Sesuaikan tampilan, perilaku jendela, dan cara Sela berjalan di perangkat ini.
+                  </p>
+                </div>
+              </div>
+              <div class="settings-layout">
+                <aside class="settings-index" aria-label="Bagian pengaturan">
+                  <a href="#set-appearance" class="is-active">Tampilan</a>
+                  <a href="#set-app">Aplikasi</a>
+                  <a href="#set-bridge">Penghubung</a>
+                  <a href="#set-about">Tentang</a>
+                </aside>
+                <div class="settings-stack">
+                  <section class="card setting-group" id="set-appearance">
+                    <div class="setting-group-head">
+                      <span class="icon-box"
+                        ><svg class="icon"><use href="#i-monitor" /></svg
+                      ></span>
+                      <div>
+                        <h3>Tampilan</h3>
+                        <p>Tema dan gerak antarmuka</p>
+                      </div>
+                    </div>
+                    <div class="setting-block">
+                      <div class="setting-block-head">
+                        <strong>Tema</strong>
+                        <p>Ikuti sistem, atau pilih gelap/terang.</p>
+                      </div>
+                      <div class="theme-options" role="radiogroup" aria-label="Tema">
+                        <button
+                          class="theme-choice"
+                          type="button"
+                          role="radio"
+                          data-theme-choice="auto"
+                          aria-checked="false"
+                        >
+                          <span class="theme-swatch swatch-auto"><i></i><i></i></span>
+                          <span class="theme-choice-copy"
+                            ><strong>Auto</strong><small>Ikut sistem</small></span
+                          >
+                          <svg class="icon theme-check"><use href="#i-check" /></svg>
+                        </button>
+                        <button
+                          class="theme-choice"
+                          type="button"
+                          role="radio"
+                          data-theme-choice="dark"
+                          aria-checked="false"
+                        >
+                          <span class="theme-swatch swatch-dark"><i></i><i></i></span>
+                          <span class="theme-choice-copy"
+                            ><strong>Gelap</strong><small>Grafit</small></span
+                          >
+                          <svg class="icon theme-check"><use href="#i-check" /></svg>
+                        </button>
+                        <button
+                          class="theme-choice"
+                          type="button"
+                          role="radio"
+                          data-theme-choice="light"
+                          aria-checked="false"
+                        >
+                          <span class="theme-swatch swatch-light"><i></i><i></i></span>
+                          <span class="theme-choice-copy"
+                            ><strong>Terang</strong><small>Kertas</small></span
+                          >
+                          <svg class="icon theme-check"><use href="#i-check" /></svg>
+                        </button>
+                      </div>
+                    </div>
+                    <div class="setting-row">
+                      <div>
+                        <strong>Gerak</strong>
+                        <p>Kurangi animasi antarmuka.</p>
+                      </div>
+                      <div class="segmented" role="group" aria-label="Gerak">
+                        <button type="button" data-motion-choice="full">Penuh</button>
+                        <button type="button" data-motion-choice="reduced">Dikurangi</button>
+                      </div>
+                    </div>
+                    <div class="setting-row">
+                      <div>
+                        <strong>Bahasa antarmuka</strong>
+                        <p>Pilih bahasa tampilan aplikasi.</p>
+                      </div>
+                      <div class="segmented" role="group" aria-label="Bahasa antarmuka">
+                        <button type="button" data-language-choice="system" aria-pressed="false">
+                          Ikuti sistem
+                        </button>
+                        <button type="button" data-language-choice="id" aria-pressed="false">
+                          Bahasa Indonesia
+                        </button>
+                        <button type="button" data-language-choice="en" aria-pressed="false">
+                          English
+                        </button>
+                      </div>
+                    </div>
+                  </section>
+
+                  <section class="card setting-group" id="set-app">
+                    <div class="setting-group-head">
+                      <span class="icon-box"
+                        ><svg class="icon"><use href="#i-activity" /></svg
+                      ></span>
+                      <div>
+                        <h3>Aplikasi</h3>
+                        <p>Notifikasi dan perilaku saat jendela ditutup</p>
+                      </div>
+                    </div>
+                    <div class="setting-row">
+                      <div>
+                        <strong>Notifikasi sistem</strong>
+                        <p>Beri tahu saat kuota habis atau kunci ditolak.</p>
+                      </div>
+                      <button
+                        class="switch"
+                        type="button"
+                        role="switch"
+                        data-setting-toggle="notifications"
+                        aria-label="Notifikasi sistem"
+                      >
+                        <span></span>
+                      </button>
+                    </div>
+                    <div class="setting-row">
+                      <div>
+                        <strong>Mulai otomatis</strong>
+                        <p>Buka Sela saat Anda masuk ke sistem.</p>
+                      </div>
+                      <button
+                        class="switch"
+                        type="button"
+                        role="switch"
+                        data-setting-toggle="autostart"
+                        aria-label="Mulai otomatis"
+                      >
+                        <span></span>
+                      </button>
+                    </div>
+                    <div class="setting-row">
+                      <div>
+                        <strong>Perkecil ke tray</strong>
+                        <p>Tombol tutup menyembunyikan jendela, penghubung tetap hidup.</p>
+                      </div>
+                      <button
+                        class="switch"
+                        type="button"
+                        role="switch"
+                        data-setting-toggle="minimize_to_tray"
+                        aria-label="Perkecil ke tray"
+                      >
+                        <span></span>
+                      </button>
+                    </div>
+                  </section>
+
+                  <section class="card setting-group" id="set-bridge">
+                    <div class="setting-group-head">
+                      <span class="icon-box"
+                        ><svg class="icon"><use href="#i-signal" /></svg
+                      ></span>
+                      <div>
+                        <h3>Penghubung</h3>
+                        <p>Alamat dan protokol lokal untuk extension</p>
+                      </div>
+                    </div>
+                    <div class="kv-row">
+                      <span>WebSocket lokal</span><code>ws://127.0.0.1:43127/sela</code
+                      ><button
+                        class="copy-btn"
+                        type="button"
+                        data-copy="ws://127.0.0.1:43127/sela"
+                        aria-label="Salin alamat WebSocket"
+                      >
+                        <svg class="icon"><use href="#i-copy" /></svg>
+                      </button>
+                    </div>
+                    <div class="kv-row">
+                      <span>Origin extension</span
+                      ><code>chrome-extension://dpimnfikcpglljnkgpofcejmdiameckb</code
+                      ><button
+                        class="copy-btn"
+                        type="button"
+                        data-copy="chrome-extension://dpimnfikcpglljnkgpofcejmdiameckb"
+                        aria-label="Salin origin extension"
+                      >
+                        <svg class="icon"><use href="#i-copy" /></svg>
+                      </button>
+                    </div>
+                    <div class="kv-row">
+                      <span>Versi extension</span><code id="settings-ext-version">0.0.1</code>
+                    </div>
+                    <div class="setting-actions">
+                      <button class="btn btn-secondary btn-sm" type="button" id="btn-reset-stats">
+                        <svg class="icon"><use href="#i-refresh" /></svg>Reset statistik
+                      </button>
+                      <button
+                        class="btn btn-secondary btn-sm data-danger"
+                        type="button"
+                        id="data-clear"
+                      >
+                        <svg class="icon"><use href="#i-trash" /></svg>Hapus data
+                      </button>
+                    </div>
+                  </section>
+
+                  <section class="card setting-group about-group" id="set-about">
+                    <div class="setting-group-head">
+                      <span class="icon-box"
+                        ><svg class="icon"><use href="#i-info" /></svg
+                      ></span>
+                      <div>
+                        <h3>Tentang Sela</h3>
+                        <p>Penghubung Rust dan antarmuka native Tauri</p>
+                      </div>
+                    </div>
+                    <div class="about-grid">
+                      <div>
+                        <span>Versi desktop</span><strong id="settings-version">0.0.1</strong>
+                      </div>
+                      <div><span>Protokol</span><strong>WebSocket v1</strong></div>
+                      <div><span>Mesin</span><strong>Rust + Tauri 2</strong></div>
+                      <div><span>Huruf</span><strong>DM Sans · Lora</strong></div>
+                      <div class="settings-storage-row">
+                        <span>Database</span><strong>SQLite</strong>
+                      </div>
+                    </div>
+                    <p class="colophon">
+                      Semua huruf, ikon, dan aset dibundel lokal. Aplikasi tidak memuat aset dari
+                      jaringan saat berjalan.
+                    </p>
+                  </section>
+                </div>
+              </div>
+            </section>
+          </main>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADD KEY / PROVIDER MODAL -->
+    <div class="modal-backdrop" id="modal-root" hidden>
+      <div
+        class="modal-card key-sheet provider-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <div class="modal-head">
+          <span class="icon-box"
+            ><svg class="icon"><use href="#i-key" /></svg
+          ></span>
+          <div>
+            <h3 id="modal-title">Tambah kunci Gemini</h3>
+            <p class="card-desc" id="modal-desc">
+              Kunci baru disimpan aman dan tidak ditampilkan ulang.
+            </p>
+          </div>
+          <button class="icon-btn" type="button" id="modal-close" aria-label="Tutup dialog">
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+        <form id="key-form" autocomplete="off">
+          <div class="modal-body">
+            <div class="provider-fields" id="provider-fields" hidden>
+              <div class="modal-role" role="group" aria-label="Jenis provider">
+                <button
+                  type="button"
+                  class="segment-btn"
+                  data-provider-role="ai"
+                  aria-pressed="true"
+                >
+                  <svg class="icon"><use href="#i-languages" /></svg>Provider AI
+                </button>
+                <button
+                  type="button"
+                  class="segment-btn"
+                  data-provider-role="stt"
+                  aria-pressed="false"
+                >
+                  <svg class="icon"><use href="#i-wave" /></svg>Provider STT
+                </button>
+              </div>
+              <div class="field-grid">
+                <div>
+                  <label class="field-label" for="provider-name">Nama provider</label>
+                  <input
+                    id="provider-name"
+                    class="input"
+                    type="text"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder="Mis. OpenAI"
+                    maxlength="40"
+                  />
+                </div>
+                <div>
+                  <label class="field-label" for="provider-prefix">ID unik</label>
+                  <input
+                    id="provider-prefix"
+                    class="input mono"
+                    type="text"
+                    autocomplete="off"
+                    spellcheck="false"
+                    placeholder="openai"
+                    maxlength="24"
+                    aria-describedby="provider-prefix-hint"
+                  />
+                </div>
+              </div>
+              <p class="hint provider-prefix-hint" id="provider-prefix-hint">
+                Dipakai di depan id model agar tidak bentrok, mis. ai/openai/gpt-6.2-sol dan
+                stt/openai/gpt-transcribe
+              </p>
+              <div>
+                <label class="field-label" for="provider-ai-format">Provider</label>
+                <select
+                  id="provider-ai-format"
+                  class="sr-only-select"
+                  tabindex="-1"
+                  aria-hidden="true"
+                >
+                  <option value="openai">OpenAI</option>
+                  <option value="anthropic">Anthropic</option>
+                  <option value="google">Google</option>
+                  <option value="deepseek">DeepSeek</option>
+                  <option value="stt-google" hidden>Google Live</option>
+                  <option value="stt-openai" hidden>OpenAI Audio</option>
+                  <option value="stt-deepseek" hidden>DeepSeek ASR</option>
+                  <option value="stt-deepgram" hidden>Deepgram</option>
+                </select>
+                <div
+                  class="format-picker"
+                  data-format-picker="provider-ai-format"
+                  role="radiogroup"
+                  aria-label="Provider"
+                ></div>
+              </div>
+              <div>
+                <label class="field-label" for="provider-ai-url">Base URL</label>
+                <input
+                  id="provider-ai-url"
+                  class="input"
+                  type="url"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="https://api.openai.com/v1"
+                />
+              </div>
+              <div>
+                <label class="field-label" for="provider-ai-model">Model (satu per baris)</label>
+                <textarea
+                  id="provider-ai-model"
+                  class="input mono"
+                  rows="2"
+                  spellcheck="false"
+                  autocomplete="off"
+                  placeholder="gpt-6.2-sol"
+                ></textarea>
+              </div>
+            </div>
+            <label class="field-label" for="key-input" id="key-input-label">Kunci API</label>
+            <div class="secret-wrap">
+              <textarea
+                id="key-input"
+                class="input secret-input"
+                rows="3"
+                spellcheck="false"
+                autocomplete="off"
+                placeholder="Tempel kunci API"
+              ></textarea>
+              <button
+                class="reveal-btn"
+                type="button"
+                data-reveal="key-input"
+                aria-label="Tampilkan kunci"
+              >
+                <svg class="icon"><use href="#i-eye" /></svg>
+              </button>
+            </div>
+            <div class="field-meta">
+              <span class="key-count-hint is-empty" id="key-count-hint"
+                >Belum ada kunci terdeteksi</span
+              >
+              <span class="hint" id="key-hint"
+                >Pisahkan dengan koma, baris baru, titik koma, atau array</span
+              >
+            </div>
+            <p class="form-error" id="key-error" role="alert" hidden></p>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-secondary" type="button" id="modal-cancel">Batal</button>
+            <button class="btn btn-primary" type="submit" id="key-submit">
+              <svg class="icon"><use href="#i-plus" /></svg
+              ><span id="key-submit-label">Simpan kunci</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ADD MODEL MODAL -->
+    <div class="modal-backdrop" id="model-add-root" hidden>
+      <div
+        class="modal-card key-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="model-add-title"
+      >
+        <div class="modal-head">
+          <span class="icon-box"
+            ><svg class="icon"><use href="#i-brain-cog" /></svg
+          ></span>
+          <div>
+            <h3 id="model-add-title">Tambah model</h3>
+            <p class="card-desc" id="model-add-desc">
+              Model baru untuk provider. Nama model harus unik.
+            </p>
+          </div>
+          <button class="icon-btn" type="button" id="model-add-close" aria-label="Tutup dialog">
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+        <form id="model-add-form" autocomplete="off">
+          <div class="modal-body">
+            <label class="field-label" for="model-add-input">Nama model</label>
+            <input
+              id="model-add-input"
+              class="input mono"
+              type="text"
+              spellcheck="false"
+              autocomplete="off"
+              maxlength="120"
+              placeholder="model-name"
+              aria-label="Nama model"
+            />
+            <p class="form-error" id="model-add-error" role="alert" hidden></p>
+          </div>
+          <div class="modal-actions">
+            <button class="btn btn-secondary" type="button" id="model-add-cancel">Batal</button>
+            <button class="btn btn-primary" type="submit" id="model-add-submit">
+              <svg class="icon"><use href="#i-plus" /></svg>Simpan model
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- REMOVE PROVIDER MODAL -->
+    <div class="modal-backdrop" id="provider-remove-root" hidden>
+      <div
+        class="modal-card key-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="provider-remove-title"
+      >
+        <div class="modal-head">
+          <span class="icon-box"
+            ><svg class="icon"><use href="#i-trash" /></svg
+          ></span>
+          <div>
+            <h3 id="provider-remove-title">Hapus provider?</h3>
+            <p class="card-desc">
+              Provider <strong id="provider-remove-name"></strong> akan dihapus dari daftar beserta
+              kuncinya. Tindakan ini tidak dapat dibatalkan.
+            </p>
+          </div>
+          <button
+            class="icon-btn"
+            type="button"
+            id="provider-remove-close"
+            aria-label="Tutup dialog"
+          >
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" type="button" id="provider-remove-cancel">Batal</button>
+          <button class="btn btn-danger" type="button" id="provider-remove-confirm">
+            <svg class="icon"><use href="#i-trash" /></svg>Hapus provider
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- REMOVE MODEL MODAL -->
+    <div class="modal-backdrop" id="model-remove-root" hidden>
+      <div
+        class="modal-card key-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="model-remove-title"
+      >
+        <div class="modal-head">
+          <span class="icon-box"
+            ><svg class="icon"><use href="#i-trash" /></svg
+          ></span>
+          <div>
+            <h3 id="model-remove-title">Hapus model?</h3>
+            <p class="card-desc">
+              Model <code class="mono" id="model-remove-name"></code> akan dihapus dari
+              <strong id="model-remove-provider"></strong> dan dikeluarkan dari rotasi. Tindakan ini
+              tidak dapat dibatalkan.
+            </p>
+          </div>
+          <button class="icon-btn" type="button" id="model-remove-close" aria-label="Tutup dialog">
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" type="button" id="model-remove-cancel">Batal</button>
+          <button class="btn btn-danger" type="button" id="model-remove-confirm">
+            <svg class="icon"><use href="#i-trash" /></svg>Hapus model
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CLEAR DATA MODAL -->
+    <div class="modal-backdrop" id="data-clear-root" hidden>
+      <div
+        class="modal-card key-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="data-clear-title"
+      >
+        <div class="modal-head">
+          <span class="icon-box"
+            ><svg class="icon"><use href="#i-trash" /></svg
+          ></span>
+          <div>
+            <h3 id="data-clear-title">Hapus semua data?</h3>
+            <p class="card-desc">
+              Riwayat terjemahan, komentar, draft, sesi, dan penggunaan kunci akan dihapus permanen
+              dari perangkat ini. Tindakan ini tidak dapat dibatalkan.
+            </p>
+          </div>
+          <button class="icon-btn" type="button" id="data-clear-close" aria-label="Tutup dialog">
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" type="button" id="data-clear-cancel">Batal</button>
+          <button class="btn btn-danger" type="button" id="data-clear-confirm">
+            <svg class="icon"><use href="#i-trash" /></svg>Hapus semua data
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXTENSION GUIDE MODAL -->
+    <div class="modal-backdrop" id="ext-sheet-root" hidden>
+      <div
+        class="modal-card key-sheet"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="ext-sheet-title"
+      >
+        <div class="modal-head">
+          <span class="icon-box"
+            ><svg class="icon"><use href="#i-puzzle" /></svg
+          ></span>
+          <div>
+            <h3 id="ext-sheet-title">Extension Sela</h3>
+            <p class="card-desc" id="ext-sheet-desc">Belum terpasang di browser ini.</p>
+          </div>
+          <button class="icon-btn" type="button" id="ext-sheet-close" aria-label="Tutup dialog">
+            <svg class="icon"><use href="#i-x" /></svg>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="ext-detected" id="ext-detected" hidden>
+            <p class="ext-detected-text" id="ext-detected-text"></p>
+          </div>
+          <div class="ext-guide" id="ext-guide" hidden>
+            <p class="ext-guide-note">
+              Extension belum terdeteksi. Pasang lewat Chrome atau Chromium desktop 116+:
+            </p>
+            <ol class="ext-steps" data-i18n-html="ext.steps">
+              <li>
+                Ekstrak <code>sela-chrome-0.0.1.zip</code> lalu buka folder
+                <code>sela/extension</code>.
+              </li>
+              <li>
+                Buka <code>chrome://extensions</code>, aktifkan <strong>Mode developer</strong>.
+              </li>
+              <li>
+                Pilih <strong>Load unpacked</strong>, lalu pilih folder <code>extension</code>.
+              </li>
+              <li>Muat ulang halaman extension, lalu tekan <strong>Periksa lagi</strong>.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" type="button" id="ext-sheet-cancel">Tutup</button>
+          <button class="btn btn-primary" type="button" id="ext-sheet-check" hidden>
+            <svg class="icon"><use href="#i-refresh" /></svg>Periksa lagi
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMAND PALETTE -->
+    <div class="palette-backdrop" id="palette-root" hidden>
+      <div class="palette-card" role="dialog" aria-modal="true" aria-label="Daftar perintah">
+        <div class="palette-input-row">
+          <svg class="icon"><use href="#i-search" /></svg>
+          <input
+            id="palette-input"
+            type="text"
+            placeholder="Cari perintah"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Cari perintah"
+            role="combobox"
+            aria-expanded="false"
+            aria-controls="palette-results"
+            aria-autocomplete="list"
+          />
+          <kbd>Esc</kbd>
+        </div>
+        <div
+          class="palette-results"
+          id="palette-results"
+          role="listbox"
+          aria-label="Hasil perintah"
+        ></div>
+        <div class="palette-foot">
+          <span><kbd>↑</kbd><kbd>↓</kbd> navigasi</span>
+          <span><kbd>Enter</kbd> jalankan</span>
+          <span><kbd>Esc</kbd> tutup</span>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="router-fullscreen"
+      id="router-fullscreen"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="router-fullscreen-title"
+    >
+      <div class="router-fullscreen-head">
+        <div>
+          <h3 id="router-fullscreen-title">Gateway</h3>
+          <p class="card-desc">Tiap titik adalah panggilan yang baru selesai.</p>
+        </div>
+        <div class="router-head-actions">
+          <div class="router-legend">
+            <span><i class="router-dot is-translate"></i>Terjemahan</span>
+            <span><i class="router-dot is-compose"></i>Compose</span>
+            <span><i class="router-dot is-stt"></i>Speech-to-Text</span>
+          </div>
+          <button
+            class="icon-btn"
+            type="button"
+            id="router-fullscreen-close"
+            aria-label="Tutup tampilan penuh"
+            title="Tutup tampilan penuh"
+          >
+            <svg class="icon"><use href="#i-minimize" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="router-fullscreen-body">
+        <div class="router-stage" id="router-stage-full">
+          <div class="router-graphic" role="img" aria-label="Alur gateway ke model aktif">
+            <canvas class="gateway-scene" id="gateway-scene-full" aria-hidden="true"></canvas>
+            <svg
+              class="router-svg"
+              id="router-svg-full"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <g class="router-links" id="router-links-full"></g>
+              <g class="router-pulses" id="router-pulses-full"></g>
+            </svg>
+            <div class="router-nodes" id="router-nodes-full"></div>
+          </div>
+          <div class="zoom-dock" role="group" aria-label="Zoom gateway" data-zoom-target="router">
+            <button
+              class="zoom-btn"
+              type="button"
+              data-zoom-step="out"
+              aria-label="Perkecil"
+              title="Perkecil"
+            >
+              <svg class="icon"><use href="#i-zoom-out" /></svg>
+            </button>
+            <span class="zoom-value" aria-live="polite">100%</span>
+            <button
+              class="zoom-btn"
+              type="button"
+              data-zoom-step="in"
+              aria-label="Perbesar"
+              title="Perbesar"
+            >
+              <svg class="icon"><use href="#i-zoom-in" /></svg>
+            </button>
+            <button
+              class="zoom-btn zoom-reset"
+              type="button"
+              data-zoom-step="reset"
+              aria-label="Reset zoom"
+              title="Reset zoom"
+              disabled
+            >
+              <svg class="icon"><use href="#i-rotate-ccw" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="latency-fullscreen"
+      id="latency-fullscreen"
+      hidden
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="latency-fullscreen-title"
+    >
+      <div class="latency-fullscreen-head">
+        <div>
+          <h3 id="latency-fullscreen-title">Distribusi latensi</h3>
+          <p class="card-desc">Persentil dari seluruh panggilan yang cocok filter.</p>
+        </div>
+        <div class="router-head-actions">
+          <span class="latency-samples" id="latency-fullscreen-samples">0 sampel</span>
+          <button
+            class="icon-btn"
+            type="button"
+            id="latency-fullscreen-close"
+            aria-label="Tutup tampilan penuh"
+            title="Tutup tampilan penuh"
+          >
+            <svg class="icon"><use href="#i-minimize" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="latency-chart-wrap">
+        <div class="latency-fullscreen-chart" id="latency-chart">
+          <div
+            class="latency-chart-graphic"
+            role="img"
+            aria-label="Grafik distribusi latensi P50 sampai P99"
+          >
+            <div class="latency-chart-plot" id="latency-chart-plot">
+              <div class="latency-chart-grid" aria-hidden="true"></div>
+              <svg class="latency-chart-svg" id="latency-chart-svg" aria-hidden="true"></svg>
+            </div>
+          </div>
+          <div
+            class="zoom-dock"
+            role="group"
+            aria-label="Zoom grafik distribusi latensi"
+            data-zoom-target="latency"
+          >
+            <button
+              class="zoom-btn"
+              type="button"
+              data-zoom-step="out"
+              aria-label="Perkecil"
+              title="Perkecil"
+            >
+              <svg class="icon"><use href="#i-zoom-out" /></svg>
+            </button>
+            <span class="zoom-value" aria-live="polite">100%</span>
+            <button
+              class="zoom-btn"
+              type="button"
+              data-zoom-step="in"
+              aria-label="Perbesar"
+              title="Perbesar"
+            >
+              <svg class="icon"><use href="#i-zoom-in" /></svg>
+            </button>
+            <button
+              class="zoom-btn zoom-reset"
+              type="button"
+              data-zoom-step="reset"
+              aria-label="Reset zoom"
+              title="Reset zoom"
+              disabled
+            >
+              <svg class="icon"><use href="#i-rotate-ccw" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <ul class="latency-fullscreen-legend" id="latency-legend"></ul>
+    </div>
+
+    <div class="toast-stack" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+    <script src="vendor/gsap.min.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/signal.js"></script>
+    <script src="js/onboard-scene.js"></script>
+    <script src="js/gateway-scene.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
