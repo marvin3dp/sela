@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Sela main window: local UI events and a narrow command surface.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

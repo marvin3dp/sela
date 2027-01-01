@@ -1,0 +1,9 @@
+GSAP 3.15.1 — GreenSock standard license ("No Charge" license)
+https://gsap.com/standard-license
+
+Copyright 2026, GreenSock, Inc. All rights reserved.
+
+GSAP is free for most uses under the GreenSock Standard License. See the URL
+above for the full terms; the license covers the bundled file
+vendor/gsap.min.js (gsap@3.15.1/dist/gsap.min.js) used for onboarding and
+gateway motion in Sela.
