@@ -1,0 +1,46 @@
+{
+  "name": "sela-translation",
+  "version": "0.0.2",
+  "private": true,
+  "homepage": "https://github.com/marvin3dp/sela#readme",
+  "bugs": {
+    "url": "https://github.com/marvin3dp/sela/issues"
+  },
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marvin3dp/sela.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-reporter=spec --test-concurrency=1 tests/*.test.mjs",
+    "test:extension": "node --test --test-reporter=spec --test-concurrency=1 extension/tests/*.test.mjs",
+    "test:ui": "node --test --test-reporter=spec --test-concurrency=1 desktop/tests/ui/*.test.mjs",
+    "test:desktop": "node --test --test-reporter=spec --test-concurrency=1 desktop/tests/*.test.mjs desktop/tests/ui/*.test.mjs",
+    "test:all": "npm run test && npm run test:extension && npm run test:desktop",
+    "desktop:dev": "cd desktop && tauri dev",
+    "desktop:build": "cd desktop && tauri build",
+    "desktop:test": "cargo test --manifest-path desktop/Cargo.toml --workspace",
+    "desktop:check": "cargo fmt --manifest-path desktop/Cargo.toml --all --check && cargo clippy --manifest-path desktop/Cargo.toml --workspace --all-targets -- -D warnings",
+    "pack:zip": "python3 tools/pack.py",
+    "test:sheets": "node desktop/tests/sheets.mjs",
+    "format": "oxfmt . && npm run format:xml",
+    "format:check": "oxfmt --check . && npm run format:xml:check",
+    "format:xml": "node tools/format-xml.mjs",
+    "format:xml:check": "node tools/format-xml.mjs --check",
+    "format:rust": "cargo fmt --manifest-path desktop/Cargo.toml --all",
+    "lint": "oxlint --deny-warnings .",
+    "lint:fix": "oxlint --fix ."
+  },
+  "devDependencies": {
+    "@prettier/plugin-xml": "^3.4.2",
+    "@tauri-apps/cli": "^2.13.1",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "playwright": "^1.60.0",
+    "prettier": "^3.10.3"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}

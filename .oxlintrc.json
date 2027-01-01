@@ -1,0 +1,51 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "unicorn", "oxc", "typescript", "promise", "node", "import"],
+  "categories": {
+    "correctness": "error"
+  },
+  "env": {
+    "builtin": true,
+    "browser": true,
+    "node": true,
+    "webextensions": true,
+    "worker": true
+  },
+  "rules": {
+    "no-unused-vars": [
+      "error",
+      {
+        "caughtErrors": "none",
+        "ignoreRestSiblings": true,
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_"
+      }
+    ],
+    "prefer-const": "error",
+    "no-var": "error"
+  },
+  "overrides": [
+    {
+      "files": ["tests/*.mjs", "extension/tests/*.mjs", "desktop/tests/ui/*.mjs"],
+      "rules": {
+        "no-eval": "off"
+      }
+    }
+  ],
+  "ignorePatterns": [
+    "extension/tests/vendor/**",
+    "desktop/ui/vendor/**",
+    "desktop/src-tauri/gen/**",
+    "dist/**",
+    "out/**",
+    "node_modules/**",
+    "screenshots/**",
+    "docs/**",
+    ".remember/**",
+    ".claude/**",
+    ".agents/**",
+    "tools/__pycache__/**",
+    "**/__pycache__/**",
+    "package-lock.json"
+  ]
+}

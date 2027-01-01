@@ -1,0 +1,198 @@
+<div id="showcase">
+  <header class="navbar">
+    <div class="navin">
+      <div class="brand"><img src="assets/sela.svg" alt="" />Sela</div>
+      <span class="navDivider"></span>
+      <div class="context">Penerjemah LIVE</div>
+      <span class="fill"></span>
+      <span class="demoTag"><i></i>Demo interaktif</span>
+      <button id="installGuide">
+        <svg class="ic bookIcon" viewBox="0 0 24 24">
+          <path class="icPageL" d="M12 6c-3.5-2.1-6.3-2.1-10-1v14c3.7-1.1 6.5-1.1 10 1" />
+          <path class="icPageR" d="M12 20c3.5-2.1 6.3-2.1 10-1V5c-3.7-1.1-6.5-1.1-10 1" />
+          <path d="M12 6v14" /></svg
+        >Panduan instalasi
+      </button>
+    </div>
+  </header>
+  <div class="deck">
+    <div id="screenColumn">
+      <section class="stage" id="stage" aria-label="Contoh siaran LIVE, simulasi teks tanpa audio">
+        <img
+          class="photo"
+          src="media/studio.jpg"
+          alt="Ilustrasi host bermain gitar akustik dengan mikrofon di sebuah studio musik"
+        />
+        <div class="shade"></div>
+        <div class="corner">
+          <span class="broadcast"
+            ><svg class="ic" viewBox="0 0 24 24">
+              <path
+                d="M4.8 5a10 10 0 0 0 0 14M8 8.2a5.5 5.5 0 0 0 0 7.6M19.2 5a10 10 0 0 1 0 14M16 8.2a5.5 5.5 0 0 1 0 7.6"
+              />
+              <circle cx="12" cy="12" r="1.75" fill="currentColor" stroke="none" /></svg
+            ><span class="demoBadge">DEMO</span>LIVE</span
+          >
+          <span class="viewerLanguage"
+            ><svg class="ic"><use href="#ic-translate" /></svg
+            ><span id="previewCodes">JA → ID</span></span
+          >
+        </div>
+        <div id="subWrap"><span id="subtitle" dir="auto"></span></div>
+        <div class="transport">
+          <input
+            id="timeline"
+            type="range"
+            aria-label="Posisi demo"
+            min="0"
+            max="80000"
+            step="100"
+            value="0"
+          />
+          <div class="playback">
+            <button id="playerPause" title="Jeda" aria-label="Jeda">
+              <svg class="ic"><use href="#ic-pause" /></svg>
+            </button>
+            <span id="now">00:00</span><span class="sep">/</span
+            ><span class="length" id="duration">01:20</span>
+            <span class="fill"></span>
+            <button
+              id="styleButton"
+              aria-label="Atur gaya subtitle"
+              title="Atur gaya subtitle"
+              aria-haspopup="dialog"
+            >
+              <b>Aa</b><span id="motionName">Per kata</span
+              ><svg class="ic tiny"><use href="#ic-down" /></svg>
+            </button>
+            <button
+              id="ccButton"
+              title="Subtitle pada video"
+              aria-label="Subtitle pada video"
+              aria-pressed="true"
+            >
+              <svg class="ic"><use href="#ic-cc" /></svg>
+            </button>
+            <button id="expand" aria-label="Perbesar pemutar" title="Perbesar pemutar">
+              <svg class="ic expandIcon" viewBox="0 0 24 24">
+                <path class="icTL" d="M4 9V4h5" />
+                <path class="icTR" d="M15 4h5v5" />
+                <path class="icBR" d="M20 15v5h-5" />
+                <path class="icBL" d="M9 20H4v-5" /></svg
+              ><svg class="ic shrinkIcon" viewBox="0 0 24 24">
+                <path class="icTL" d="M9 4v5H4" />
+                <path class="icTR" d="M20 9h-5V4" />
+                <path class="icBL" d="M4 15h5v5" />
+                <path class="icBR" d="M15 20v-5h5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <div class="creator">
+        <div class="face"><img alt="" src="media/face.jpg" /></div>
+        <div class="grow">
+          <div class="streamTitle">Sesi akustik di Tokyo</div>
+          <p>Aoi Takahashi <span> · </span> @aoi.music</p>
+        </div>
+        <button id="restartDemo" aria-label="Ulangi demo" title="Putar ulang dari awal">
+          <svg class="ic"><use href="#ic-replay" /></svg><span>Ulangi demo</span>
+        </button>
+      </div>
+      <div
+        class="demoComposer"
+        id="demoCommentForm"
+        role="group"
+        aria-label="Simulasi kirim komentar LIVE"
+      >
+        <input
+          id="demoCommentInput"
+          type="text"
+          maxlength="150"
+          placeholder="Ketik komentar ke @aoi.music…"
+          aria-label="Ketik komentar ke host"
+        />
+        <span class="demoEmoji" aria-hidden="true"
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M8.4 14.4a4.4 4.4 0 0 0 7.2 0" />
+            <circle cx="9.1" cy="9.6" r="1" fill="currentColor" stroke="none" />
+            <circle cx="14.9" cy="9.6" r="1" fill="currentColor" stroke="none" /></svg
+        ></span>
+        <button
+          id="demoTranslateBtn"
+          type="button"
+          data-state="idle"
+          title="Terjemahkan komentar ke bahasa host (Jepang)"
+          aria-label="Terjemahkan komentar ke bahasa host (Jepang)"
+        >
+          <svg
+            data-mark="translate"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <g>
+              <path d="m5 8 6 6" />
+              <path d="m4 14 6-6 2-3" />
+              <path d="M2 5h12" />
+              <path d="M7 2h1" />
+              <path d="m22 22-5-10-5 10" />
+              <path d="M14 18h6" />
+            </g></svg
+          ><svg
+            data-mark="undo"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M8.25 14.5 2 8.25l6.25-6.25" />
+            <path d="M2 8.25h13.13a6.88 6.88 0 0 1 0 13.75H10.75" />
+          </svg>
+        </button>
+        <button
+          id="demoSendBtn"
+          type="button"
+          title="Kirim komentar ke ruang LIVE"
+          aria-label="Kirim komentar"
+        >
+          <svg
+            class="ic"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 22V2" />
+            <path d="m4 10 8-8 8 8" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!--PANEL-->
+  </div>
+  <footer class="previewFooter">
+    <svg class="ic" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 11v5m0-9v.2" /></svg
+    ><span>Simulasi tanpa audio. Teks contoh sudah disiapkan dan tidak menggunakan API.</span
+    ><span class="fill"></span><span class="version">Sela &nbsp;·&nbsp; v{{EXT_VERSION}}</span>
+  </footer>
+</div>

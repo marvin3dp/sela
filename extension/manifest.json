@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "description": "__MSG_extDescription__",
+  "version": "0.0.2",
+  "default_locale": "id",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvhEmlWs3DPCNngSgMp7IHT8wBj7qQviMV1ykZp6ydHGmKD7J83W5bz7TuLRIvLSLczooV3DWJ9yCnvqpG19luqlYzz7kbJ3VL2JYS1a92Xx8Ax16125bloggBTvkDpkvUmDFuXLm2rU+MUYn7lpll2FdArZ3jSMWgi+jP1ctnPyfGuSEQGqF+mILAQUtCiiapRUYWDDcnoxmw2qgGGv9DLCRZ5k+bLpT8ILsSO9KQb4uQ67Mw2vqIeFHhRRdNU3JBHB1kjuGnSzeF4daGrnRXyQcfV4kl3jYW4ezXVEzA3KKrwfClYwXDfNZ8AMenju9Z6mdG41cZXXozWHceYr7xwIDAQAB",
+  "permissions": ["activeTab", "tabCapture", "scripting", "sidePanel", "storage"],
+  "action": {
+    "default_title": "__MSG_actionTitle__",
+    "default_icon": {
+      "16": "assets/sela-16.png",
+      "24": "assets/sela-24.png",
+      "32": "assets/sela-32.png",
+      "48": "assets/sela-48.png",
+      "128": "assets/sela-128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/sela-16.png",
+    "24": "assets/sela-24.png",
+    "32": "assets/sela-32.png",
+    "48": "assets/sela-48.png",
+    "128": "assets/sela-128.png"
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+L",
+        "mac": "MacCtrl+Shift+L"
+      }
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'self' ws://127.0.0.1:43127; img-src 'self' data: https://*.tiktokcdn.com https://*.tiktokcdn-us.com https://*.tiktokcdn-eu.com https://*.tiktokcdn-asia.com https://*.jtvnw.net https://*.ggpht.com https://*.googleusercontent.com; font-src 'self'; style-src 'self'; frame-src 'none'; media-src 'none'; form-action 'none'; frame-ancestors 'none'; worker-src 'self'"
+  }
+}

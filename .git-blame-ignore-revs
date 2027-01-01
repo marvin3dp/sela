@@ -1,0 +1,10 @@
+# Revisions that only reformat code (no logic change). GitHub's blame view
+# ignores the hashes listed here automatically; locally enable with:
+#
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+#
+# After committing the one-time formatting pass (see README "Format & kontribusi"),
+# add its full 40-character commit hash below, one per line, then commit this file.
+# Example:
+#   # chore: format codebase with oxfmt, prettier xml, rustfmt
+#   0123456789abcdef0123456789abcdef01234567
