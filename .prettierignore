@@ -1,0 +1,17 @@
+# Read by Prettier (XML formatting) and by oxfmt as a global ignore file.
+node_modules/
+dist/
+out/
+desktop/target/
+desktop/src-tauri/gen/
+desktop/ui/vendor/
+extension/tests/vendor/
+screenshots/
+docs/media/
+tools/__pycache__/
+.remember/
+.claude/
+.agents/
+package-lock.json
+**/*.min.js
+**/*.min.css

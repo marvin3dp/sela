@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+  <meta charset="utf-8" />
+  <title>Uji ruang LIVE • Sela</title>
+  <style>
+body{margin:30px;color:white;background:#111319;font:16px system-ui}main{display:flex;gap:25px;align-items:start}
+video{background:linear-gradient(135deg,#223c44,#344253);border-radius:18px;width:57vw;height:75vh;display:block}
+section{width:29vw;max-height:75vh;overflow:auto}section>[data-e2e]{margin-bottom:8px}
+[data-e2e=message-owner-name]{color:#f4be83;margin-right:8px}button{padding:6px}
+</style>
+  <main>
+    <video id="stream" playsinline></video>
+    <section data-e2e="live-chat-container">
+      <h2>Obrolan LIVE</h2>
+      <div data-e2e="chat-message" id="one">
+        <div class="aa-DivUserInfo">
+          <img alt="avatar" /><span data-e2e="message-owner-name">Mina</span><span>LV 22</span>
+        </div>
+        <div class="bb-DivComment">
+          <span>Can I order two?</span><span hidden>DON'T READ</span> <img alt="💚" />
+        </div>
+      </div>
+      <div data-e2e="enter-message"><span data-e2e="message-owner-name">Sean</span> joined</div>
+      <div data-e2e="chat-message">
+        <span data-e2e="message-owner-name">Mei</span
+        ><span class="live-shared-ui-chat-list-chat-message-comment">あしたも配信しますか？</span>
+      </div>
+      <div data-e2e="chat-message">
+        <span data-e2e="message-owner-name">Anna</span
+        ><span class="break-words align-middle">¿Qué hora es?</span>
+      </div>
+      <div data-e2e="chat-message">
+        <span data-e2e="message-owner-name">Kai</span>
+        <div class="SpanGiftCount">x3</div>
+        <span class="break-words align-middle">gift!</span>
+      </div>
+      <div data-e2e="chat-message" hidden>
+        <span data-e2e="message-owner-name">Bob</span
+        ><span class="break-words align-middle">HIDDEN</span>
+      </div>
+      <div data-e2e="chat-message" id="plain">
+        <span data-e2e="message-owner-name">Alya</span>: Hello world 🌻<button>REPLY</button>
+      </div>
+      <div data-e2e="chat-message" id="waiting"></div>
+      <div
+        id="liveNoticeBanner"
+        style="position:relative;z-index:99999;background:#262626;padding:4px 8px;border-radius:8px;font-size:12px"
+      >
+        user856047825 sudah bergabung
+      </div>
+      <div
+        id="inputPill"
+        data-e2e="live-chat-input-container"
+        style="display:flex;align-items:center;gap:6px;overflow:hidden;position:relative;z-index:1;height:32px;padding:0 5px 0 12px;border-radius:999px;background:#3b3b3b;border:1px solid #7a7a7a"
+      >
+        <div
+          id="chatInput"
+          contenteditable="plaintext-only"
+          class="css-DivEditor"
+          style="flex:1;min-width:60px;font-size:13px;outline:none"
+        >
+          DRAFT
+        </div>
+        <button
+          id="emojiBtn"
+          data-e2e="comment-emoji"
+          type="button"
+          aria-label="Emoji"
+          style="width:20px;height:20px;padding:0;border:0;border-radius:50%;background:#d9d9d9;color:#1a1a1a;display:inline-flex;align-items:center;justify-content:center"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M8.4 14.4a4.4 4.4 0 0 0 7.2 0" />
+            <circle cx="9.1" cy="9.6" r="1" fill="currentColor" stroke="none" />
+            <circle cx="14.9" cy="9.6" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </button>
+        <button
+          id="chatPost"
+          data-e2e="comment-post"
+          type="button"
+          aria-label="Kirim"
+          style="width:22px;height:22px;padding:0;border-radius:50%;border:0;background:#fe2c55;color:#fff;display:inline-flex;align-items:center;justify-content:center"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 19V6" />
+            <path d="m6 11 6-6 6 6" />
+          </svg>
+        </button>
+      </div>
+    </section>
+  </main>
+  <video style="position:fixed;bottom:0;right:0;width:72px;height:72px"></video>
+  <button id="tone">Bunyikan nada uji</button>
+  <script>
+// Local integration fixture only: no external resources, microphone or actual account.
+document.querySelector('#tone').onclick=async()=>{
+ const ctx=new AudioContext();window.testAudio=ctx;
+ const wave=ctx.createOscillator(),gain=ctx.createGain();gain.gain.value=.03;
+ wave.connect(gain).connect(ctx.destination);wave.start();await ctx.resume();
+};
+</script>
+</html>

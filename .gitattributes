@@ -1,0 +1,14 @@
+# Normalize working tree line endings to LF so formatter diffs stay clean on every OS.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.icns binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.zip binary
+*.deb binary
+*.AppImage binary

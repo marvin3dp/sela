@@ -1,0 +1,21 @@
+Sela - provider brand marks
+===========================
+
+The provider avatars in the Provider page use the official brand marks of their
+owners, bundled locally as inline SVG symbols in index.html. Source: Brandfetch
+Brand API (https://api.brandfetch.io/v2/brands/domain/{domain}), dark-theme
+symbols, fetched 2026-12-25.
+
+- Google "G" mark: google.com symbol (multi-colour gradient reference artwork),
+  Brand ID id6O2oGzv-.
+- Anthropic mark: anthropic.com symbol, Brand ID idmJWF3N06.
+- DeepSeek whale mark: deepseek.com symbol, Brand ID idC_7w82en (#4D6BFE).
+- Deepgram mark: deepgram.com symbol, Brand ID idzwZUV5rL (#1d1d1d).
+- OpenAI blossom mark: openai.com symbol, Brand ID idR3duQxYl (#000000).
+
+All marks are trademarks of their respective owners and are used only to
+identify which provider / API a configuration talks to. They are not
+endorsed by or affiliated with Sela.
+
+Lucide icons (lucide.dev) are used for the interface and are licensed under
+ISC (see Lucide-ISC.txt).
